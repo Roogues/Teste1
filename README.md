@@ -1,3 +1,12 @@
+# Aplicativos deste repositório
+
+| Aplicativo | Onde | O que é |
+|---|---|---|
+| ⚒️ **AppForge** | [`index.html`](index.html) | Construtor visual de aplicativos |
+| 🎮 **SuperNova** | [`snes/index.html`](snes/index.html) | Emulador de Super Nintendo com melhoria de imagem ([documentação](snes/README.md)) |
+
+---
+
 # ⚒️ AppForge — Construtor de Aplicativos
 
 Um aplicativo para criar aplicativos: monte apps visualmente, sem escrever código, e exporte o resultado como um arquivo HTML independente.

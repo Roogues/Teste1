@@ -1,0 +1,244 @@
+/* SuperNova — folha de estilo da interface do emulador */
+:root {
+  --bg: #0f1220;
+  --panel: #171b2e;
+  --panel-2: #1e2340;
+  --border: #2a3055;
+  --text: #e8eaf6;
+  --muted: #9aa0c3;
+  --accent: #6c5ce7;
+  --accent-2: #00cec9;
+  --danger: #e05563;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ------------------------------------------------------------ barra superior */
+header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+header .logo {
+  font-weight: 800;
+  font-size: 19px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  white-space: nowrap;
+}
+header .subtitle { color: var(--muted); font-size: 13px; white-space: nowrap; }
+header .spacer, footer .spacer { flex: 1; }
+
+.btn {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .15s, border-color .15s, transform .05s;
+}
+.btn:hover { background: #262c50; border-color: #3a4278; }
+.btn:active { transform: translateY(1px); }
+.btn.primary { background: var(--accent); border-color: var(--accent); font-weight: 600; }
+.btn.primary:hover { background: #7d6ef0; }
+.btn.ghost { padding: 8px 10px; }
+
+/* -------------------------------------------------------------- área central */
+main { flex: 1; display: flex; min-height: 0; }
+
+#stage {
+  flex: 1;
+  position: relative;
+  background: #05060c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+#screen {
+  width: 100%;
+  height: 100%;
+  display: block;
+  image-rendering: pixelated;
+  background: #000;
+}
+
+/* Aviso inicial — some assim que uma ROM é carregada. */
+.empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  padding: 24px;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 40%, rgba(108, 92, 231, .16), transparent 60%);
+}
+body.has-rom .empty { display: none; }
+.empty h1 { font-size: 26px; font-weight: 700; }
+.empty p { color: var(--muted); font-size: 14px; }
+.empty .hint { font-size: 12px; opacity: .8; }
+.empty code {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1px 6px;
+  font-size: 12px;
+}
+.empty .keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  max-width: 560px;
+  margin-top: 10px;
+}
+.empty .keys span {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.empty .keys b { color: var(--text); }
+
+body.dragging #stage { outline: 2px dashed var(--accent-2); outline-offset: -12px; }
+
+/* ------------------------------------------------------------------ painel */
+#panel {
+  width: 320px;
+  flex-shrink: 0;
+  background: var(--panel);
+  border-left: 1px solid var(--border);
+  overflow-y: auto;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+body.panel-hidden #panel { display: none; }
+
+.game h2 { font-size: 15px; margin-bottom: 8px; }
+.rom-info { display: grid; gap: 4px; font-size: 12px; }
+.rom-info div { display: flex; justify-content: space-between; gap: 10px; }
+.rom-info span { color: var(--muted); }
+.rom-info b { font-weight: 600; text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.group {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+details.group > summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+details.group > summary::before { content: '▸'; color: var(--accent-2); transition: transform .15s; }
+details.group[open] > summary::before { transform: rotate(90deg); }
+details.group > summary::-webkit-details-marker { display: none; }
+
+.row { display: flex; flex-direction: column; gap: 5px; font-size: 12px; color: var(--muted); }
+.row.check { flex-direction: row; align-items: center; gap: 8px; }
+.row i { font-style: normal; color: var(--text); float: right; }
+.row span { display: flex; justify-content: space-between; }
+
+select, input[type="range"] {
+  width: 100%;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 13px;
+}
+input[type="range"] { padding: 0; height: 22px; accent-color: var(--accent); cursor: pointer; }
+input[type="checkbox"] { accent-color: var(--accent); width: 15px; height: 15px; cursor: pointer; }
+input:disabled { opacity: .45; cursor: not-allowed; }
+
+/* ----------------------------------------------------------- controles touch */
+.touch { display: none; }
+@media (hover: none) and (pointer: coarse) {
+  .touch {
+    display: flex;
+    position: absolute;
+    inset: auto 0 0 0;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 12px;
+    gap: 12px;
+    pointer-events: none;
+  }
+  .touch > * { pointer-events: auto; }
+  .touch button {
+    background: rgba(30, 35, 64, .75);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 50%;
+    width: 52px;
+    height: 52px;
+    font-size: 15px;
+  }
+  .dpad, .face { display: grid; grid-template-columns: repeat(3, 52px); grid-template-rows: repeat(3, 52px); gap: 2px; }
+  .dpad [data-button="UP"] { grid-area: 1 / 2; }
+  .dpad [data-button="LEFT"] { grid-area: 2 / 1; }
+  .dpad [data-button="RIGHT"] { grid-area: 2 / 3; }
+  .dpad [data-button="DOWN"] { grid-area: 3 / 2; }
+  .face [data-button="X"] { grid-area: 1 / 2; }
+  .face [data-button="Y"] { grid-area: 2 / 1; }
+  .face [data-button="A"] { grid-area: 2 / 3; }
+  .face [data-button="B"] { grid-area: 3 / 2; }
+  .center { display: flex; gap: 8px; align-self: center; }
+  .center button { width: auto; height: 34px; border-radius: 999px; padding: 0 14px; font-size: 12px; }
+}
+
+/* ------------------------------------------------------------------ rodapé */
+footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 14px;
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--muted);
+}
+#status.warn { color: #ffd479; }
+#fps { font-variant-numeric: tabular-nums; }
+
+@media (max-width: 860px) {
+  header .subtitle { display: none; }
+  #panel { position: absolute; right: 0; top: 0; bottom: 0; z-index: 10; box-shadow: -8px 0 24px rgba(0,0,0,.5); }
+  body:not(.panel-hidden) #stage { filter: brightness(.9); }
+}
