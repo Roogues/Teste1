@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SuperNova — Emulador de Super Nintendo com melhoria de imagem</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="panel-open">
+
+<header>
+  <div class="logo">🎮 SuperNova</div>
+  <div class="subtitle">Emulador de Super Nintendo com melhoria de imagem</div>
+  <div class="spacer"></div>
+  <button class="btn primary" id="btnOpen">📂 Abrir ROM</button>
+  <button class="btn" id="btnDemo" title="Roda uma cena de teste sem precisar de ROM">✨ Demonstração</button>
+  <button class="btn" id="btnPause">⏸ Pausar</button>
+  <button class="btn" id="btnReset">↺ Reiniciar</button>
+  <button class="btn" id="btnState" title="F2">💾 Salvar estado</button>
+  <button class="btn" id="btnLoadState" title="F4">📥 Carregar estado</button>
+  <button class="btn" id="btnShot">📸 Captura</button>
+  <button class="btn" id="btnFullscreen">⛶ Tela cheia</button>
+  <button class="btn ghost" id="btnPanel" title="Mostrar/ocultar ajustes">⚙</button>
+  <input type="file" id="fileInput" accept=".smc,.sfc,.fig,.swc,.bin,.zip" hidden>
+</header>
+
+<main>
+  <section id="stage">
+    <canvas id="screen" width="1024" height="896"></canvas>
+
+    <div class="empty">
+      <h1>Arraste uma ROM aqui</h1>
+      <p>Formatos aceitos: <code>.sfc</code>, <code>.smc</code>, <code>.fig</code>, <code>.swc</code> e <code>.zip</code>.</p>
+      <p class="hint">Os arquivos ficam apenas no seu navegador — nada é enviado para servidor algum.</p>
+      <div class="keys">
+        <span><b>← ↑ → ↓</b> direcional</span>
+        <span><b>Z</b> B</span><span><b>X</b> A</span>
+        <span><b>A</b> Y</span><span><b>S</b> X</span>
+        <span><b>Q</b> L</span><span><b>W</b> R</span>
+        <span><b>Enter</b> Start</span><span><b>Espaço</b> Select</span>
+        <span><b>Tab</b> avanço rápido</span><span><b>P</b> pausa</span>
+        <span><b>F2/F4</b> salvar/carregar</span>
+      </div>
+    </div>
+
+    <div class="touch">
+      <div class="dpad">
+        <button data-button="UP">▲</button>
+        <button data-button="LEFT">◀</button>
+        <button data-button="RIGHT">▶</button>
+        <button data-button="DOWN">▼</button>
+      </div>
+      <div class="face">
+        <button data-button="X">X</button>
+        <button data-button="Y">Y</button>
+        <button data-button="A">A</button>
+        <button data-button="B">B</button>
+      </div>
+      <div class="center">
+        <button data-button="SELECT">Select</button>
+        <button data-button="START">Start</button>
+      </div>
+    </div>
+  </section>
+
+  <aside id="panel">
+    <div class="game">
+      <h2 id="gameTitle">Nenhum jogo carregado</h2>
+      <div id="romInfo" class="rom-info"></div>
+    </div>
+
+    <div class="group">
+      <label class="row">
+        <span>Perfil de imagem</span>
+        <select id="preset">
+          <option value="original">Original (sem tratamento)</option>
+          <option value="hd">HD suave</option>
+          <option value="nitido">Nítido moderno</option>
+          <option value="crt">TV de tubo</option>
+          <option value="arcade">Arcade</option>
+          <option value="pixel">Pixel perfeito</option>
+        </select>
+      </label>
+
+      <label class="row check">
+        <input type="checkbox" id="compare">
+        <span>Comparar antes / depois</span>
+      </label>
+      <label class="row">
+        <span>Posição da régua</span>
+        <input type="range" id="comparePos" min="0" max="1" step="0.01" value="0.5" disabled>
+      </label>
+    </div>
+
+    <details class="group" open>
+      <summary>Ampliação</summary>
+      <label class="row">
+        <span>Algoritmo</span>
+        <select id="filter">
+          <option value="nearest">Pixel puro</option>
+          <option value="bilinear">Suavizado (bilinear)</option>
+          <option value="sharp">Bilinear nítido</option>
+          <option value="scale2x">Scale2x / EPX</option>
+          <option value="scale3x">Scale3x</option>
+          <option value="xbr">xBR (bordas curvas)</option>
+          <option value="edgeaa">Antisserrilhado direcional</option>
+        </select>
+      </label>
+      <label class="row slider">
+        <span>Intensidade <i data-value-for="filterStrength"></i></span>
+        <input type="range" id="filterStrength" min="0" max="1" step="0.05" value="1">
+      </label>
+      <label class="row slider">
+        <span>Escala interna <i data-value-for="internalScale"></i>×</span>
+        <input type="range" id="internalScale" min="1" max="6" step="1" value="4">
+      </label>
+      <label class="row">
+        <span>Proporção</span>
+        <select id="aspect">
+          <option value="4:3">4:3 (como na TV)</option>
+          <option value="8:7">8:7 (pixels quadrados)</option>
+          <option value="integer">Escala inteira</option>
+        </select>
+      </label>
+    </details>
+
+    <details class="group" open>
+      <summary>Acabamento</summary>
+      <label class="row slider">
+        <span>Nitidez <i data-value-for="sharpen"></i></span>
+        <input type="range" id="sharpen" min="0" max="1" step="0.05" value="0.15">
+      </label>
+      <label class="row slider">
+        <span>Brilho difuso <i data-value-for="bloom"></i></span>
+        <input type="range" id="bloom" min="0" max="1" step="0.05" value="0.12">
+      </label>
+      <label class="row slider">
+        <span>Sangramento NTSC <i data-value-for="ntsc"></i></span>
+        <input type="range" id="ntsc" min="0" max="1" step="0.05" value="0">
+      </label>
+    </details>
+
+    <details class="group">
+      <summary>Efeito de tubo (CRT)</summary>
+      <label class="row slider">
+        <span>Scanlines <i data-value-for="scanline"></i></span>
+        <input type="range" id="scanline" min="0" max="1" step="0.05" value="0">
+      </label>
+      <label class="row slider">
+        <span>Espessura do feixe <i data-value-for="scanlineBeam"></i></span>
+        <input type="range" id="scanlineBeam" min="0" max="1" step="0.05" value="0.5">
+      </label>
+      <label class="row">
+        <span>Máscara de fósforo</span>
+        <select id="maskType">
+          <option value="0">Nenhuma</option>
+          <option value="1">Grade de abertura</option>
+          <option value="2">Shadow mask</option>
+          <option value="3">Slot mask</option>
+        </select>
+      </label>
+      <label class="row slider">
+        <span>Força da máscara <i data-value-for="maskStrength"></i></span>
+        <input type="range" id="maskStrength" min="0" max="1" step="0.05" value="0.25">
+      </label>
+      <label class="row slider">
+        <span>Curvatura <i data-value-for="curvature"></i></span>
+        <input type="range" id="curvature" min="0" max="0.4" step="0.02" value="0">
+      </label>
+      <label class="row slider">
+        <span>Vinheta <i data-value-for="vignette"></i></span>
+        <input type="range" id="vignette" min="0" max="1" step="0.05" value="0">
+      </label>
+    </details>
+
+    <details class="group">
+      <summary>Cor</summary>
+      <label class="row slider">
+        <span>Saturação <i data-value-for="saturation"></i></span>
+        <input type="range" id="saturation" min="0" max="2" step="0.02" value="1.05">
+      </label>
+      <label class="row slider">
+        <span>Contraste <i data-value-for="contrast"></i></span>
+        <input type="range" id="contrast" min="0.5" max="1.8" step="0.02" value="1.02">
+      </label>
+      <label class="row slider">
+        <span>Brilho <i data-value-for="brightness"></i></span>
+        <input type="range" id="brightness" min="-0.3" max="0.3" step="0.01" value="0">
+      </label>
+      <label class="row slider">
+        <span>Gama <i data-value-for="gamma"></i></span>
+        <input type="range" id="gamma" min="0.6" max="1.6" step="0.02" value="1">
+      </label>
+    </details>
+
+    <details class="group">
+      <summary>Som</summary>
+      <label class="row slider">
+        <span>Volume</span>
+        <input type="range" id="volume" min="0" max="1" step="0.05" value="0.7">
+      </label>
+      <label class="row check">
+        <input type="checkbox" id="mute">
+        <span>Sem som</span>
+      </label>
+    </details>
+  </aside>
+</main>
+
+<footer>
+  <span id="status">Carregando…</span>
+  <span class="spacer"></span>
+  <span id="fps">0 fps</span>
+</footer>
+
+<script src="js/core/rom.js"></script>
+<script src="js/core/cpu.js"></script>
+<script src="js/core/ppu.js"></script>
+<script src="js/core/dsp.js"></script>
+<script src="js/core/spc700.js"></script>
+<script src="js/core/apu.js"></script>
+<script src="js/core/bus.js"></script>
+<script src="js/core/snes.js"></script>
+<script src="js/demo/demo.js"></script>
+<script src="js/video/shaders.js"></script>
+<script src="js/video/renderer.js"></script>
+<script src="js/audio/audio.js"></script>
+<script src="js/ui/app.js"></script>
+</body>
+</html>

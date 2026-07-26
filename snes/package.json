@@ -1,0 +1,10 @@
+{
+  "name": "supernova-snes",
+  "version": "1.0.0",
+  "description": "Emulador de Super Nintendo com pipeline de melhoria de imagem em WebGL2",
+  "private": true,
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "license": "MIT"
+}
