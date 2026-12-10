@@ -1,0 +1,95 @@
+# Apêndice
+
+## As fontes, e o estado de cada uma
+
+| Autor | Obra | Como se lê |
+|---|---|---|
+| Auteroche | O Diagnóstico na Medicina Chinesa | escaneado, sem camada de texto. Lê-se por imagem. É a espinha de todas as fichas |
+| Bob Flaws | O Segredo do Diagnóstico Chinês pelo Pulso | escaneado. A Tabela 7.5, síndrome → pulso, está em todas as fichas |
+| Jeremy Ross | Zang Fu | tem texto, com OCR ruim. Conferir na imagem antes de citar |
+| Wang Shu-he | The Pulse Classic (Mai Jing), trad. Yang Shou-zhong | texto limpo, em inglês. A fonte original, do século III |
+
+⚠ **O desvio de página do Auteroche muda conforme a região do livro**, porque ele foi digitalizado em paisagem e há trechos de página única no meio.
+
+| Região | A conta |
+|---|---|
+| Pulso, livro 213 a 233 | PDF = (livro + 112) ÷ 2 |
+| Zang Fu, a partir do PDF 211 | livro = 2 × PDF − 124 |
+| Zang Fu, a abertura | PDF 207 = livro 294 e PDF 208 = livro 295 são páginas únicas |
+| Flaws | PDF = livro + 13 |
+
+🔴 **Conferir sempre pelo número impresso no alto da página.**
+
+## O placar do estudo comparativo
+
+🔑 **A conclusão: não há divergência de substância entre os autores nos Zang Fu.** O que há é **vocabulário de tradução diferente** e **cobertura diferente**.
+
+| Autor | O que ele dá que os outros não dão |
+|---|---|
+| Auteroche | a etiopatogenia passo a passo, o porquê de cada sintoma · as figuras sinóticas · as síndromes de meridiano, que nenhum dos outros tem · as síndromes complexas |
+| Flaws | a tabela síndrome → pulso mais completa · o pulso em haste de cebolinha no Baço que não segura o sangue, que o Auteroche não lista · o capítulo das posições cubitais |
+| Ross | a tendência natural de cada órgão, com a razão: Rim profundo porque guarda o Jing, Fígado tenso porque perde a soltura, Baço vazio e médio porque faz o Sangue, Pulmão superficial porque é o Qi |
+| Mai Jing | os sintomas por posição e por nível, e eles batem com os manuais modernos 1.700 anos depois |
+
+**As equivalências de tradução, fixadas:** lento (Huan) = relaxado · mole (Ru) = macio ou úmido · tenso (Jin) = apertado ou duro · escorregadio (Hua) = deslizante.
+
+⚠ **A armadilha do "tenso" (acrescentado em 10/12/2026):** no **Auteroche**, "tenso" é o **Jin** (no Flaws, "apertado"; no Ross, "duro"). No **Ross**, a palavra "tenso" é o pulso **EM CORDA (Xian)** — é assim que este material sempre leu a Tabela 17.4 e a tendência do Fígado. A mesma palavra, dois pulsos. Ao citar o Ross, escrever "em corda" e anotar que no livro está "tenso". ⬜ Confirmar no original inglês (wiry × tight).
+
+## A divergência dos dois níveis, e como ela terminou
+
+A tabela de correspondência em dois níveis (víscera no superficial, órgão no profundo) foi contestada pelo Ross, que a chamou de invenção inglesa moderna. **Ele apontou o Mai Jing, e o clássico respondeu.** A divergência tinha três partes:
+
+1. ✅ **Os dois níveis têm fonte clássica.** Fu é yang, logo superficial; Zang é yin, logo profundo. **O Ross errou ao chamar de invenção.**
+
+2. ✅ **O Pericárdio não é posição de pulso** no clássico, e sim canal a agulhar. **O Ross acertou aqui.**
+
+3. 🔴 **Triplo Aquecedor na posição 3 direita TEM fonte clássica.** O Mai Jing escreve "the infant door, which is also called the triple burner". **O que o clássico nunca põe nessa posição é o Mestre do Coração.**
+
+⬜ **Falta só ele dizer qual correspondência usa na clínica.**
+
+## As decisões de terminologia dele, de 06/12/2026
+
+> "Vamos usar o termo POSIÇÃO. Cun, guan, chi. Aí fica mais fácil, a posição 1, 2 e 3."
+
+**posição 1 = cun** (indicador) · **posição 2 = guan** (médio) · **posição 3 = chi** (anular). No prontuário escreve-se posição 2 esquerda em corda. ⛔ Não se escreve "barreira", "polegar" nem "pé".
+
+> "Vamos substituir o termo DESLIZANTE por ESCORREGADIO."
+
+**Escorregadio sempre**, inclusive dentro das citações do Auteroche e do Flaws, que imprimem "deslizante". ⚠ **A troca é dele, e está anunciada nas fichas.** A edição brasileira do Ross já usa "escorregadio".
+
+## O que ainda não foi fichado do acervo
+
+- **Auteroche, a palpação do corpo** (pele, inchaço, procura de pus, mãos e pés, ventre e epigástrio), livro 234 a 236
+
+- **Flaws, capítulos 5, 6 e 8 a 12** — a interpretação e as sensações posição por posição
+
+- **O índice completo do Mai Jing** além do capítulo das 24
+
+- 📌 **Sionneau e Deadman**, os outros dois autores do acervo, **não entraram neste estudo**
+
+- 📌 **Ping Chen e Michel Odoul**, que também estão na pasta Autores, **não entraram neste estudo**
+
+- 📌 **As fichas de inspeção, de língua e de interrogatório** existem (as fichas citam `../inspecao/01-shen-cor-e-corpo.md`, `../inspecao/02-partes-do-corpo.md`, `../inspecao/03-excrecoes-e-dedo-da-crianca.md`, `../lingua/02-forma-e-fissuras.md` e a "ficha do interrogatório"), mas **não vieram neste compilado**, e por isso não estão nesta skill
+
+## O que espera a palavra dele
+
+1. **Qual correspondência de pulso ele usa na clínica**, agora que o Mai Jing falou.
+
+2. 🔴 **Confirmar que, na notação de pontos do Auteroche, AM = Vaso Concepção e DM = Vaso Governador. ⚠ É leitura minha, não está escrito no livro, e todos os pontos citados nestas fichas dependem disso.**
+
+   📌 *Conferência acrescentada em 10/12/2026, que reforça a leitura mas não substitui a confirmação:* todos os números citados com AM e DM caem em pontos coerentes com a indicação — 26 DM = VG-26 (Renzhong) para síncope · 20 DM = VG-20 (Baihui) · 14 DM = VG-14 (Dazhui) para Calor · 15 DM = VG-15 (Yamen) para abrir os orifícios · 4 AM + 8 AM = VC-4 (Guanyuan) + VC-8 (Shenque) para "fazer voltar o Yang", e o VC-8 é classicamente ponto só de moxa, o que bate com a indicação de moxa · 14 AM = VC-14 · 17 AM = VC-17. ⬜ **A confirmação definitiva é a legenda de notação do próprio livro**, que deve estar na introdução ou no capítulo de pontos.
+
+## Correções desta versão (10/12/2026)
+
+Feitas ao transformar o compilado de 06/12/2026 em skill. As que mudam conteúdo clínico (2, 3 e 4) estão marcadas também na própria ficha.
+
+1. **Removida a regra do receituário.** Saíram todos os blocos "⛔ No receituário dela", "⛔ Isto não vai no papel dela" e "⛔ Prognóstico não vai no receituário dela". As informações clínicas em volta (correspondência ocidental, prognóstico) foram mantidas.
+2. **Zang Fu 5 — a tabela de conferência do Fígado foi refeita** a partir das transcrições da Tab. 7.5 do Flaws e da Tab. 17.4 do Ross que estão no próprio material. A versão anterior tinha células sem fonte. Duas diferenças reais apareceram: o Vento por Yang do Fígado (Auteroche fino, Flaws rápido) e o "flutuante" do Ross no Sangue vazio.
+3. **Zang Fu 4 — "Água transbordando: Flaws profundo, lento"** saiu, porque a Tab. 7.5 transcrita não tem essa entrada. Nas fichas Zang Fu 3 e 4, a coluna do Ross ganhou aviso de que vem de uma tabela não transcrita aqui.
+4. **Pulso 6 — o item 2 do "O que fica"** ainda dizia que o Triplo Aquecedor na posição 3 direita era acréscimo posterior, contradizendo a correção feita no próprio dia 06/12. Corrigido: só o Mestre do Coração é acréscimo.
+5. **Pulso 6 — os blocos estavam numerados ① ② ⑤ ③ ④.** Renumerados em ordem, e as remissões "seção ⑤" viraram "seção ③".
+6. **Zang Fu 6 — "o Rim entra em cinco das doze (… na verdade seis)"** virou "seis das doze".
+7. **Pulso 2 — "na clínica dela"** virou "na clínica".
+8. **Apêndice** — acrescentadas a armadilha do "tenso" no Ross, a conferência da notação AM/DM e a lista do que não entrou.
+9. **Pulso 1 — "barreira esquerda em corda"** (blocos ③ e ⑧, escritos antes da decisão de 06/12) virou "posição 2 esquerda em corda", e o item ⑧.1 passou a falar em posição 1, 2 e 3. As tabelas que transcrevem o livro mantêm "polegar, barreira, pé", porque são a palavra do livro.
+10. **Pulso 2 — o título "PULSO DESLIZANTE (Hua)"** virou "PULSO ESCORREGADIO (Hua)", pela decisão de 06/12. Também foram desfeitos hifens quebrados da conversão do PDF (como "BP- 4" e "VC- 17") e separados os títulos F1, F2 e F3 do Vento do Fígado, que vinham colados ao texto.
