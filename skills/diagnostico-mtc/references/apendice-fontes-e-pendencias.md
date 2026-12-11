@@ -127,6 +127,10 @@ Entrou **`interrogatorio/questionario-de-anamnese.md`**, a versão de consulta d
 **O que mudou na revisão:**
 - **Perguntas acrescentadas:** vieram das fichas Zang Fu, cada uma com a fonte. São elas: calor nos cinco centros; diarreia de madrugada; gotejamento; ventre depois de comer; zumbido de cigarra ou de mar; olho seco; queda e pancada; fluxo forte depois de esforço; menopausa; o bloco para homens; resfriado e catarro; peso embaixo e prolapso; bola na garganta; pernas firmes ou moles; dente mole.
 - **Divergências marcadas:** a sede (Auteroche × Ross, que são vizinhos, não contraditórios) e a dor menstrual (momento, do Ross, junto do caráter, do Auteroche).
-- **Pendências do terapeuta:** a dor cardíaca verdadeira como quadro agudo; a leitura da vida sexual; as leituras para crianças; a página de "dor ocular → Coração".
+- **Decididos pelo terapeuta na mesma data:**
+  - a dor cardíaca verdadeira passa a atendimento imediato em outro lugar (princípio 5 e Alertas do SKILL.md);
+  - o bloco das crianças fica só com perguntas;
+  - a leitura "dor ocular → Coração" fica como está na ficha original.
+- **Pendente:** a leitura da vida sexual, que espera o Ross, cap. 4 (PDF págs. 50 a 52), numa sessão no computador dele.
 
 **Arquivos de uso clínico:** existem três documentos, todos fora deste repositório e com a mesma numeração de blocos: o formulário, o guia de leitura e o guia de sessão.

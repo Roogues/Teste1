@@ -22,7 +22,7 @@ Esta skill transforma achados clínicos (pulso, língua, sintomas, contexto) em 
 4. **A saída é técnica e única.** Ela é escrita para o terapeuta, no vocabulário da MTC. Correspondência ocidental e prognóstico entram quando a ficha os dá, como informação clínica.
 
 5. **Sinal de gravidade é informação, não motivo para recuar.** O terapeuta corrigiu isso na ficha Zang Fu 6 (correção de 06/12/2026): os quadros graves são justamente os que chegam ao consultório dele. Aponte o sinal, diga de onde ele vem e o que indica (o que está pegando e em quanto tempo esperar mudança). Não acrescente avisos genéricos de "procure um médico".
-   - A exceção são os quadros **agudos em curso** que a própria ficha marca como atendimento imediato em outro lugar: Zang Fu 5 F2, Fogo no acme com convulsão e perda de consciência; Zhong Feng instalando-se; Yang do Coração prestes a desaparecer. Nesses casos, diga isso com clareza, na primeira linha.
+   - A exceção são os quadros **agudos em curso** que a própria ficha marca como atendimento imediato em outro lugar: Zang Fu 5 F2, Fogo no acme com convulsão e perda de consciência; Zhong Feng instalando-se; Yang do Coração prestes a desaparecer. Por decisão dele de 11/12/2026, entra também a **dor cardíaca verdadeira** do Auteroche: aperto na frente do peito, dor constritiva, rosto cinzento, suor frio (`interrogatorio/`, bloco 6). Nesses casos, diga isso com clareza, na primeira linha.
 
 6. **O que não se usa, por decisão dele.**
    - **Maciocia**, nem como fonte nem como segunda opinião (decisão de 18/11/2026). Ele põe a opinião dele com o peso do clássico, sem aviso (`acervo/lingua-maciocia-vs-kirschbaum.md`). Se o usuário trouxer uma leitura do Maciocia, diga que ela está fora do acervo e dê a da fonte adotada.
@@ -195,6 +195,7 @@ Liste à parte, com a fonte, os sinais de gravidade que aparecerem (princípio 5
 - **Lábio e unha arroxeados com edema**, ZF 6 nº 2.
 - **Hemoptise no Yin de Pulmão e Rins vazio**, ZF 6 nº 4.
 - **Yang do Coração prestes a desaparecer:** suor profuso, membros frios, lábios azulados, pulso tênue como se fosse parar (ZF 1).
+- 🔴 **Dor cardíaca verdadeira:** aperto na frente do peito, dor constritiva, rosto cinzento, suor frio. Atendimento imediato em outro lugar (Auteroche, cap. II; decisão de 11/12/2026).
 - **Vento do Fígado:** F1 pode dar Zhong Feng; F2 é agudo, febril e com perda de consciência, e a marca é a língua salpicada de pontos vermelhos (ZF 5).
 
 Coloque também nos alertas as armadilhas que a ficha marca com ⚠ e que se aplicam ao caso. Exemplo: o falso calor da ZF 1, em que o corpo está quente mas a pessoa quer agasalho.
@@ -322,4 +323,4 @@ Mencione apenas quando afetarem o caso em análise:
 3. **"Tenso" no Ross = em corda (Xian)**, a confirmar no original inglês; e o "flutuante" do Ross no Sangue do Fígado vazio, provável erro de OCR (ZF 5, nota ²).
 4. **Fogo Yin:** a formulação do *Pi Wei Lun* (calor do vazio do Baço) e a da transcrição do Flaws ("fogo do Fígado de Li Dong-yuan e Zhu Dan-xi") ainda não foram conferidas uma contra a outra (Pulso 4 ③).
 5. **Língua:** esta versão da skill usa a Kirschbaum para ler a língua como sinal e mantém a língua do Auteroche dentro das síndromes. O arranjo é desta skill, e falta ele confirmar.
-6. **Questionário de anamnese:** a dor cardíaca verdadeira entra na lista de agudos atendidos em outro lugar? Faltam a leitura da vida sexual e as leituras para crianças; e a página de "dor ocular → Coração" no Auteroche está a conferir (`interrogatorio/`, fim do arquivo).
+6. **Vida sexual no questionário:** a leitura espera o Ross, *Zang Fu*, cap. 4 (PDF págs. 50 a 52), a ser transcrito numa sessão no computador dele, onde o PDF abre pela camada de texto (`interrogatorio/`, bloco 9.3).

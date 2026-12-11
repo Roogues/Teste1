@@ -261,7 +261,7 @@ O formulário descreve o gosto em vez de nomeá-lo, porque para o paciente "doce
 | ➕ ventre que incha **depois** de comer | vazio de Qi do Baço. O paciente não conta isso sozinho (ZF 2, livro 309–317) |
 | 🔴 aperto na frente do peito, dor constritiva, rosto cinzento e suor frio | dor cardíaca verdadeira, quadro grave |
 
-⬜ **Pendente:** falta decidir se a dor cardíaca verdadeira entra na lista de quadros agudos atendidos na hora em outro lugar (princípio 5), junto do Fogo do Fígado no acme.
+🔴 **Decisão de 11/12/2026:** a dor cardíaca verdadeira é atendida na hora, em outro lugar. Ela entra na lista de quadros agudos do princípio 5, junto do Fogo do Fígado no acme; diga isso na primeira linha.
 
 ## 7. Ouvido, olhos e tontura
 
@@ -287,7 +287,7 @@ O ouvido se liga ao Rim, a vista se liga ao Fígado.
 
 | Resposta | Leitura |
 |---|---|
-| dor ocular lancinante com cefaleia e vertigem | calor perverso atingindo o Coração ⬜ |
+| dor ocular lancinante com cefaleia e vertigem | calor perverso atingindo o Coração |
 | olhos vermelhos e doloridos, com fotofobia | Vento-Calor |
 | idem, com lacrimejamento | Calor-Umidade |
 | queda da acuidade visual | estresse emocional, doença crônica ou idade |
@@ -313,7 +313,7 @@ O ouvido se liga ao Rim, a vista se liga ao Fígado.
 | olho que não se fixa | Yin |
 | olho vermelho | Fogo ou Yang |
 
-⬜ **A conferir: "dor ocular → Coração".** Confira na página do Auteroche (cap. II, livro 183–208), porque no resto do material o olho é do Fígado.
+**Dor ocular → Coração:** a leitura fica como está na ficha original, por decisão de 11/12/2026, embora no resto do material o olho seja do Fígado. Não a marque como dúvida.
 
 ## 8. Sono e sonhos
 
@@ -406,7 +406,7 @@ O sono mostra a abundância ou a fraqueza do Yin e do Yang.
 | exercício demais | como o trabalho em excesso: enfraquece o Qi do Rim e do Coração |
 
 - O excesso se mede pela pessoa, não pelo relógio: o que é pouco aos 25 anos pode ser demais aos 70.
-- ⬜ **Vida sexual: falta a leitura completa.** O material tem duas coisas: o excesso ou a falta de atividade sexual está entre as causas nem externas nem internas; e o esgotamento por excesso sexual é uma das causas do Yang do Rim vazio (ZF 4, livro 336–343).
+- ⬜ **Vida sexual: a leitura espera o Ross, cap. 4** (PDF págs. 50 a 52), que trata do sexo entre as causas nem externas nem internas. Ela será transcrita numa sessão no computador do terapeuta. Até lá, o material tem duas coisas: o excesso ou a falta de atividade sexual está entre essas causas; e o esgotamento por excesso sexual é uma das causas do Yang do Rim vazio (ZF 4, livro 336–343).
 
 ### 9.4 Constituição (Ross, cap. 4)
 
@@ -542,7 +542,7 @@ Regra geral: branco e fluido é vazio e frio; vermelho ou amarelo, viscoso e mal
 - Que doenças já teve, em especial catapora e sarampo? A vacinação está em dia?
 - Como são o apetite, o sono e o intestino? Como vai na escola?
 
-⬜ **Pendente: sem leitura para crianças.** Não há fonte no material que veio. Em criança pequena, o exame é o das veias do dedo indicador, que está na ficha de inspeção do Auteroche (não veio nesta skill).
+**Só perguntas, por decisão de 11/12/2026.** Nenhuma fonte do material lê as respostas: elas ficam como registro, e a leitura entra quando vier uma fonte. Se pedirem leitura, diga que está fora do acervo. Em criança pequena, o exame é o das veias do dedo indicador, que está na ficha de inspeção do Auteroche (não veio nesta skill).
 
 ---
 
@@ -697,9 +697,12 @@ Fonte: Ross, cap. 5, Tabs. 5.2 a 5.4. No formulário, a triagem é um quadro de 
   - Ainda não fichado. Se o terapeuta trouxer o nome da doença, diga que o livro existe no acervo e dê o que estiver disponível.
   - A regra do próprio livro: "mesma doença, tratamentos diferentes". O nome da doença diz onde procurar; quem fecha o padrão é a anamnese.
 
-## Pendências deste questionário
+## Decisões e pendência deste questionário
 
-1. **Dor cardíaca verdadeira:** entra ou não na lista de quadros agudos atendidos na hora em outro lugar (bloco 6)?
-2. **Vida sexual:** falta a leitura (bloco 9.3).
-3. **Crianças:** faltam as leituras (bloco 13).
-4. **"Dor ocular → Coração":** conferir a página no Auteroche (bloco 7).
+**Decididos pelo terapeuta em 11/12/2026:**
+1. **Dor cardíaca verdadeira** (bloco 6): atendimento imediato em outro lugar.
+2. **Crianças** (bloco 13): só perguntas, sem leitura, até vir fonte.
+3. **"Dor ocular → Coração"** (bloco 7): mantida como na ficha original.
+
+**Pendente:**
+4. **Vida sexual** (bloco 9.3): a leitura espera o Ross, cap. 4 (PDF págs. 50 a 52).
