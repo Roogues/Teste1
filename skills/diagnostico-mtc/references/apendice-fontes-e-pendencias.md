@@ -114,3 +114,19 @@ Também nesta data:
 
 - **Pulso 4 ③** ganhou a remissão ao *Pi Wei Lun* e o aviso de que as duas formulações do Fogo Yin (calor do vazio do Baço × "fogo do Fígado de Li Dong-yuan e Zhu Dan-xi") ainda não foram conferidas.
 - **O que espera a palavra dele** ganhou dois itens, no SKILL.md: o Fogo Yin, e o arranjo de usar a Kirschbaum para a língua como sinal mantendo a língua do Auteroche dentro das síndromes.
+
+## Acréscimo de 11/12/2026: o questionário de anamnese
+
+Entrou **`interrogatorio/questionario-de-anamnese.md`**, a versão de consulta do questionário de anamnese do terapeuta, revisado nesta data.
+
+**Bases:**
+- Auteroche, cap. II, O Interrogatório (livro 183–208);
+- Ross, *Zang Fu*, caps. 4 e 5;
+- Sionneau, *A Essência*, livro 2, no bloco por órgão.
+
+**O que mudou na revisão:**
+- **Perguntas acrescentadas:** vieram das fichas Zang Fu, cada uma com a fonte. São elas: calor nos cinco centros; diarreia de madrugada; gotejamento; ventre depois de comer; zumbido de cigarra ou de mar; olho seco; queda e pancada; fluxo forte depois de esforço; menopausa; o bloco para homens; resfriado e catarro; peso embaixo e prolapso; bola na garganta; pernas firmes ou moles; dente mole.
+- **Divergências marcadas:** a sede (Auteroche × Ross, que são vizinhos, não contraditórios) e a dor menstrual (momento, do Ross, junto do caráter, do Auteroche).
+- **Pendências do terapeuta:** a dor cardíaca verdadeira como quadro agudo; a leitura da vida sexual; as leituras para crianças; a página de "dor ocular → Coração".
+
+**Arquivos de uso clínico:** existem três documentos, todos fora deste repositório e com a mesma numeração de blocos: o formulário, o guia de leitura e o guia de sessão.

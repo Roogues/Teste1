@@ -1,11 +1,11 @@
 ---
 name: diagnostico-mtc
-description: Diagnóstico em Medicina Chinesa pelo pulso, pela língua e pelas síndromes Zang Fu, montado sobre o acervo do terapeuta (Auteroche, Bob Flaws, Jeremy Ross, Mai Jing, Sionneau, Kirschbaum). Use sempre que o usuário descrever achados de pulso (posição 1/2/3, cun/guan/chi, em corda, escorregadio, fino, profundo, rápido, sem força…), língua (fissura, marcas de dente, revestimento) ou sintomas de um paciente e quiser a diferenciação de padrões; pedir hipóteses diagnósticas em MTC; perguntar qual síndrome Zang Fu explica um quadro; montar perguntas dirigidas para uma queixa; conferir um diagnóstico contra o pulso esperado; resolver pulso que contradiz o sintoma; ou citar síndromes como Yang do Rim vazio, estagnação do Qi do Fígado, Fígado e Baço em dissonância. Vale mesmo quando a pessoa não diz "diagnóstico" e só cola o pulso e a queixa. Devolve hipóteses ranqueadas com fonte e página, perguntas de desempate e alertas, sempre para o terapeuta validar.
+description: Diagnóstico em Medicina Chinesa pelo pulso, pela língua e pelas síndromes Zang Fu, montado sobre o acervo do terapeuta (Auteroche, Bob Flaws, Jeremy Ross, Mai Jing, Sionneau, Kirschbaum). Use sempre que o usuário descrever achados de pulso (posição 1/2/3, cun/guan/chi, em corda, escorregadio, fino, profundo, rápido, sem força…), língua (fissura, marcas de dente, revestimento) ou sintomas de um paciente e quiser a diferenciação de padrões; pedir hipóteses diagnósticas em MTC; perguntar qual síndrome Zang Fu explica um quadro; ler as respostas do questionário de anamnese ou montar perguntas dirigidas para uma queixa; conferir um diagnóstico contra o pulso esperado; resolver pulso que contradiz o sintoma; ou citar síndromes como Yang do Rim vazio, estagnação do Qi do Fígado, Fígado e Baço em dissonância. Vale mesmo quando a pessoa não diz "diagnóstico" e só cola o pulso e a queixa. Devolve hipóteses ranqueadas com fonte e página, perguntas de desempate e alertas, sempre para o terapeuta validar.
 ---
 
 # Diagnóstico em Medicina Chinesa — pulso, língua e Zang Fu
 
-Esta skill transforma achados clínicos (pulso, língua, sintomas, contexto) em **hipóteses de padrão ranqueadas**, cada uma com a fonte. A base são **13 fichas**: 7 sobre o pulso e 6 sobre as síndromes dos Zang Fu. Elas foram escritas a partir do acervo do terapeuta e conferidas autor contra autor. Junto delas há **5 notas de acervo** (`references/acervo/`): a decisão sobre a fonte de língua, o mapa do Ross, o índice de sintomas do Sionneau, o *Pi Wei Lun* e como o terapeuta escolhe a técnica. Quem decide é sempre o terapeuta. A skill organiza o raciocínio, aponta o que falta perguntar e mostra onde os autores discordam.
+Esta skill transforma achados clínicos (pulso, língua, sintomas, contexto) em **hipóteses de padrão ranqueadas**, cada uma com a fonte. A base são **13 fichas**: 7 sobre o pulso e 6 sobre as síndromes dos Zang Fu. Elas foram escritas a partir do acervo do terapeuta e conferidas autor contra autor. Junto delas há **5 notas de acervo** (`references/acervo/`): a decisão sobre a fonte de língua, o mapa do Ross, o índice de sintomas do Sionneau, o *Pi Wei Lun* e como o terapeuta escolhe a técnica. E há o **questionário de anamnese** revisado (`references/interrogatorio/`), com as perguntas e a leitura de cada resposta. Quem decide é sempre o terapeuta. A skill organiza o raciocínio, aponta o que falta perguntar e mostra onde os autores discordam.
 
 **Como as fichas falam:** "eu" é quem escreveu a ficha; "ele" e "decisão dele" são o terapeuta. Quando uma ficha diz "decisão dele de 06/12/2026", trate como regra fixa. O inverso também vale: **observação sobre o jeito dele de trabalhar não vira regra sem ele dizer que é regra** (`acervo/tecnicas-do-tiago.md`).
 
@@ -62,6 +62,8 @@ Liste o que veio e o que falta. O ideal tem quatro partes:
 - **Causas que não são externas nem internas** (Ross cap. 4, `acervo/ross-zang-fu.md`): alimentação e **o modo de comer** (horário irregular, pressa, comer transtornado); ocupação, física e mental; trabalho em excesso; exercício de menos ou demais; constituição.
 
 Não trave por falta de dado: trabalhe com o que há e transforme o que falta em pergunta de desempate.
+
+**Respostas do questionário de anamnese** (blocos 1 a 13, por órgão, triagem): leia `references/interrogatorio/questionario-de-anamnese.md`. Cada resposta tem a leitura com autor e página, e as divergências já estão marcadas (a sede, a dor menstrual). O dado que falta vira a pergunta do bloco correspondente, com as palavras de lá, que o paciente entende sem saber MTC.
 
 Antes de interpretar, **desconte o que é normal** (Pulso 1 ⑥ ⑦; Pulso 2 ⑧):
 
@@ -292,13 +294,15 @@ Leia só a ficha que o caso pede. Cada ficha tem de 130 a 260 linhas, começa pe
 | `references/acervo/sionneau-indice-sintomas.md` | queixa específica: volume e página no Sionneau, para o questionário dirigido |
 | `references/acervo/pi-wei-lun.md` | Baço fraco com calor junto, Fogo Yin, Estômago vazio causando sintoma longe dele |
 | `references/acervo/tecnicas-do-tiago.md` | antes de sugerir pontos ou técnica |
+| `references/interrogatorio/questionario-de-anamnese.md` | vieram respostas da anamnese, ou falta saber o que perguntar: as perguntas por bloco, a leitura de cada resposta (Auteroche cap. II, Ross caps. 4 e 5), as perguntas-chave por órgão e a triagem |
 
-As fichas citam arquivos que **não vieram** nesta skill: `../inspecao/…`, `../lingua/…` e a "ficha do interrogatório". As notas de acervo citam `anamnese.md`, `doencas-ocidentais.md` e `memoria/feedback.md`, que são da skill de prontuário. Se a resposta depender deles, diga que o arquivo não está disponível.
+As fichas citam arquivos que **não vieram** nesta skill: `../inspecao/…`, `../lingua/…` e a "ficha do interrogatório" (o questionário em `interrogatorio/` cobre parte dela). As notas de acervo citam `anamnese.md`, `doencas-ocidentais.md` e `memoria/feedback.md`, que são da skill de prontuário. Se a resposta depender deles, diga que o arquivo não está disponível.
 
 ## Limites — o que está fora do acervo, por enquanto
 
 - **Ainda não fichado:**
-  - inspeção, língua e interrogatório (as fichas existem, mas não vieram; da língua há só as leituras da Kirschbaum em `acervo/`)
+  - inspeção e língua (as fichas existem, mas não vieram; da língua há só as leituras da Kirschbaum em `acervo/`)
+  - do interrogatório veio o questionário de anamnese revisado (`interrogatorio/`), não a ficha completa do capítulo
   - palpação do corpo (Auteroche, livro 234–236)
   - capítulos 5, 6 e 8 a 12 do Flaws
   - o índice completo do Mai Jing além das 24
@@ -318,3 +322,4 @@ Mencione apenas quando afetarem o caso em análise:
 3. **"Tenso" no Ross = em corda (Xian)**, a confirmar no original inglês; e o "flutuante" do Ross no Sangue do Fígado vazio, provável erro de OCR (ZF 5, nota ²).
 4. **Fogo Yin:** a formulação do *Pi Wei Lun* (calor do vazio do Baço) e a da transcrição do Flaws ("fogo do Fígado de Li Dong-yuan e Zhu Dan-xi") ainda não foram conferidas uma contra a outra (Pulso 4 ③).
 5. **Língua:** esta versão da skill usa a Kirschbaum para ler a língua como sinal e mantém a língua do Auteroche dentro das síndromes. O arranjo é desta skill, e falta ele confirmar.
+6. **Questionário de anamnese:** a dor cardíaca verdadeira entra na lista de agudos atendidos em outro lugar? Faltam a leitura da vida sexual e as leituras para crianças; e a página de "dor ocular → Coração" no Auteroche está a conferir (`interrogatorio/`, fim do arquivo).
