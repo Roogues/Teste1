@@ -1,13 +1,13 @@
 ---
 name: diagnostico-mtc
-description: Diagnóstico em Medicina Chinesa pelo pulso e pelas síndromes Zang Fu, montado sobre as fichas do acervo (Auteroche, Bob Flaws, Jeremy Ross e o Mai Jing de Wang Shu-he). Use sempre que o usuário descrever achados de pulso (posição 1/2/3, cun/guan/chi, em corda, escorregadio, fino, profundo, rápido, sem força…), língua ou sintomas de um paciente e quiser a diferenciação de padrões; pedir hipóteses diagnósticas em MTC; perguntar qual síndrome Zang Fu explica um quadro; conferir um diagnóstico contra o pulso esperado; resolver pulso que contradiz o sintoma; ou citar síndromes como Yang do Rim vazio, estagnação do Qi do Fígado, Fígado e Baço em dissonância, Coração e Rins sem permutação. Vale mesmo quando a pessoa não diz "diagnóstico" e só cola o pulso e a queixa. Devolve hipóteses ranqueadas com fonte e página, perguntas de desempate e alertas, sempre para o terapeuta validar.
+description: Diagnóstico em Medicina Chinesa pelo pulso, pela língua e pelas síndromes Zang Fu, montado sobre o acervo do terapeuta (Auteroche, Bob Flaws, Jeremy Ross, Mai Jing, Sionneau, Kirschbaum). Use sempre que o usuário descrever achados de pulso (posição 1/2/3, cun/guan/chi, em corda, escorregadio, fino, profundo, rápido, sem força…), língua (fissura, marcas de dente, revestimento) ou sintomas de um paciente e quiser a diferenciação de padrões; pedir hipóteses diagnósticas em MTC; perguntar qual síndrome Zang Fu explica um quadro; montar perguntas dirigidas para uma queixa; conferir um diagnóstico contra o pulso esperado; resolver pulso que contradiz o sintoma; ou citar síndromes como Yang do Rim vazio, estagnação do Qi do Fígado, Fígado e Baço em dissonância. Vale mesmo quando a pessoa não diz "diagnóstico" e só cola o pulso e a queixa. Devolve hipóteses ranqueadas com fonte e página, perguntas de desempate e alertas, sempre para o terapeuta validar.
 ---
 
-# Diagnóstico em Medicina Chinesa — pulso e Zang Fu
+# Diagnóstico em Medicina Chinesa — pulso, língua e Zang Fu
 
-Esta skill transforma achados clínicos (pulso, língua, sintomas, contexto) em **hipóteses de padrão ranqueadas**, cada uma com a fonte. A base são **13 fichas**: 7 sobre o pulso e 6 sobre as síndromes dos Zang Fu. Elas foram escritas a partir do acervo do terapeuta e conferidas autor contra autor. Quem decide é sempre o terapeuta. A skill organiza o raciocínio, aponta o que falta perguntar e mostra onde os autores discordam.
+Esta skill transforma achados clínicos (pulso, língua, sintomas, contexto) em **hipóteses de padrão ranqueadas**, cada uma com a fonte. A base são **13 fichas**: 7 sobre o pulso e 6 sobre as síndromes dos Zang Fu. Elas foram escritas a partir do acervo do terapeuta e conferidas autor contra autor. Junto delas há **5 notas de acervo** (`references/acervo/`): a decisão sobre a fonte de língua, o mapa do Ross, o índice de sintomas do Sionneau, o *Pi Wei Lun* e como o terapeuta escolhe a técnica. Quem decide é sempre o terapeuta. A skill organiza o raciocínio, aponta o que falta perguntar e mostra onde os autores discordam.
 
-**Como as fichas falam:** "eu" é quem escreveu a ficha; "ele" e "decisão dele" são o terapeuta. Quando uma ficha diz "decisão dele de 06/12/2026", trate como regra da casa.
+**Como as fichas falam:** "eu" é quem escreveu a ficha; "ele" e "decisão dele" são o terapeuta. Quando uma ficha diz "decisão dele de 06/12/2026", trate como regra fixa. O inverso também vale: **observação sobre o jeito dele de trabalhar não vira regra sem ele dizer que é regra** (`acervo/tecnicas-do-tiago.md`).
 
 ## Princípios, e por que existem
 
@@ -23,6 +23,10 @@ Esta skill transforma achados clínicos (pulso, língua, sintomas, contexto) em 
 
 5. **Sinal de gravidade é informação, não motivo para recuar.** O terapeuta corrigiu isso na ficha Zang Fu 6 (correção de 06/12/2026): os quadros graves são justamente os que chegam ao consultório dele. Aponte o sinal, diga de onde ele vem e o que indica (o que está pegando e em quanto tempo esperar mudança). Não acrescente avisos genéricos de "procure um médico".
    - A exceção são os quadros **agudos em curso** que a própria ficha marca como atendimento imediato em outro lugar: Zang Fu 5 F2, Fogo no acme com convulsão e perda de consciência; Zhong Feng instalando-se; Yang do Coração prestes a desaparecer. Nesses casos, diga isso com clareza, na primeira linha.
+
+6. **O que não se usa, por decisão dele.**
+   - **Maciocia**, nem como fonte nem como segunda opinião (decisão de 18/11/2026). Ele põe a opinião dele com o peso do clássico, sem aviso (`acervo/lingua-maciocia-vs-kirschbaum.md`). Se o usuário trouxer uma leitura do Maciocia, diga que ela está fora do acervo e dê a da fonte adotada.
+   - **Fórmulas de fitoterapia chinesa**, de qualquer livro (Sionneau, Ross, *Pi Wei Lun*). A fitoterapia dele é a ocidental, pela skill `fitoterapia-ocidental`. Desses livros se usa a teoria e o raciocínio.
 
 ## Como escrever (decisões do terapeuta)
 
@@ -55,6 +59,7 @@ Liste o que veio e o que falta. O ideal tem quatro partes:
 - **Língua:** cor, forma e revestimento.
 - **Queixa e sintomas.**
 - **Contexto:** idade, sexo, se o quadro é agudo ou crônico, estação, medicamentos e fitoterápicos em uso.
+- **Causas que não são externas nem internas** (Ross cap. 4, `acervo/ross-zang-fu.md`): alimentação e **o modo de comer** (horário irregular, pressa, comer transtornado); ocupação, física e mental; trabalho em excesso; exercício de menos ou demais; constituição.
 
 Não trave por falta de dado: trabalhe com o que há e transforme o que falta em pergunta de desempate.
 
@@ -85,11 +90,31 @@ Antes de interpretar, **desconte o que é normal** (Pulso 1 ⑥ ⑦; Pulso 2 ⑧
   - ⬜ Qual correspondência o terapeuta usa na clínica ainda está pendente, então apresente a leitura em dois níveis como possibilidade, com a fonte.
 - **Ritmo irregular** (atado, acelerado, periódico): decida por duas perguntas. A parada é regular? O pulso é rápido ou lento? (Pulso 2 ⑦)
 
+### 2b. Ler a língua
+
+🔒 **A fonte de língua é a Barbara Kirschbaum** (*Atlas of Chinese Tongue Diagnosis*, vol. 1), por decisão dele de 18/11/2026. As fichas de língua ainda não vieram. O que há são as leituras dela registradas em `acervo/lingua-maciocia-vs-kirschbaum.md`:
+
+- **As bordas não se dividem por órgão.** Fígado e Vesícula ficam juntos no terço médio (Kirschbaum, PDF pág. 23). Marca de um lado só corresponde ao **lado do corpo**. ⛔ Não escreva "borda esquerda = Fígado, direita = Vesícula", que é do Maciocia.
+- **Fissura central** é do Estômago e vem de **hábito alimentar**. Some quando o hábito muda. ⛔ Não use a "Heart crack" constitucional do Maciocia.
+- **Marcas de dente:** quanto mais fundas e nítidas, mais sério o vazio do Qi de Estômago e Baço, **e do Yang de Baço e Rim**. Marcas desiguais, de um lado só, apontam o lado do corpo.
+- **A população muda o que se vê:** fora da China, fissura por vazio de Yin é comum, e revestimento grosso e gorduroso é menos comum que nos atlas chineses.
+- ⛔ **Também caiu com o Maciocia** o mapa "centro = Baço e Estômago".
+- A língua que aparece **dentro de cada síndrome** nas fichas Zang Fu é a descrição do Auteroche e continua valendo como parte do quadro. ⬜ Se num caso uma leitura do Auteroche e uma da Kirschbaum se chocarem, mostre as duas (princípio 2).
+
 ### 3. Montar as hipóteses
 
 Vá do geral ao particular. Ferramentas e aforismos:
 
 - **O caminho:** Oito Princípios (Flaws Tab. 7.1, em Pulso 4) → Qi e Sangue (Tab. 7.2) → órgão → síndrome (fichas Zang Fu).
+- **Triagem dos Oito Princípios pelo Ross** (cap. 5, Tab. 5.2 a 5.4; `acervo/ross-zang-fu.md`), com perguntas que o paciente responde sem saber MTC:
+
+  | Pergunta | Separa |
+  |---|---|
+  | alivia ou piora com a pressão? | Vazio × Plenitude |
+  | alivia com calor ou com frio? | Frio × Calor |
+  | começou de repente ou devagar? | Superfície × Interior |
+  | voz e respiração fracas, ou altas e pesadas? | Vazio × Plenitude |
+
 - **Aforismos que orientam:**
   - "Se há Plenitude é Yang Ming, se há Vazio é Tai Yin": vazio puxa para o Baço, plenitude para o Estômago (ZF 2).
   - "Os Rins não têm a síndrome Plenitude": plenitude ali é da Bexiga ou é Fogo Vazio (ZF 4).
@@ -117,11 +142,13 @@ Se pulso e sintoma não batem:
 
 - 🔴 **Agudo segue o sintoma; crônico segue o pulso.** E, acima dos dois, **o vazio real manda sobre a plenitude aparente**, venha de onde vier (Pulso 3 ⑤).
 - **Em caso crônico por deficiência, não espere o pulso do livro**; o próprio Flaws avisa. A outra saída é o mecanismo do **Fogo Yin** (Pulso 4 ③). As duas leituras não se excluem.
+  - O Fogo Yin vem do *Pi Wei Lun* de Li Dong-yuan (`acervo/pi-wei-lun.md`): calor que nasce do vazio do Baço, em paciente cansado que come mal, e que piora quando se tenta apagá-lo com frio. Pense nele quando o caso não fecha porque tem vazio e calor juntos.
+  - ⬜ A formulação do *Pi Wei Lun* e a da transcrição do Flaws ainda não foram conferidas uma contra a outra.
 - **Prognóstico pela concordância:** doença aguda pede pulso forte, crônica pede pulso fraco; o contrário é ruim (Pulso 3 ④).
 
 ### 5. Perguntas de desempate
 
-Feche com **1 a 3 perguntas**, as que mais separam as hipóteses que sobraram. Prefira as de uma linha, que o paciente responde sem interpretação. As que as fichas já validaram:
+Feche com **1 a 3 perguntas**, as que mais separam as hipóteses que sobraram. Prefira as de uma linha, que o paciente responde sem interpretação. O critério é do Ross (cap. 17): **a pergunta boa é a que muda o diagnóstico conforme a resposta**, e o médico experiente chega lá com poucas perguntas-chave. As que o acervo já validou:
 
 | Para separar | Pergunte | Ficha |
 |---|---|---|
@@ -144,6 +171,14 @@ Feche com **1 a 3 perguntas**, as que mais separam as hipóteses que sobraram. P
 | a natureza da mucosidade | como é o escarro (cor, quantidade, consistência)? | ZF 3 |
 | umidade | boca seca **sem** sede? | ZF 3 |
 | causa iatrogênica | toma algo refrescante (Yang do Baço) ou aquecedor e ressecante, inclusive fitoterápico (Yin do Rim)? | ZF 2, ZF 4 |
+| a sede | quer gelado (Calor em excesso), não tem preferência (Calor por vazio de Yin), não quer beber (Umidade), quer quente mesmo sem sede (Frio acumulado)? | Ross, acervo |
+| dor menstrual | a dor vem antes (estagnação de Qi), durante (estase de Sangue) ou depois (vazio de Qi e de Sangue)? | Ross, acervo |
+| menorragia pelo Baço | houve trabalho físico pesado antes de começar? | Ross, acervo |
+
+**Queixa específica** (olho, ouvido, cefaleia, lombar, urina…): procure a queixa em `acervo/sionneau-indice-sintomas.md`. Ele dá o volume e a página nos 8 volumes de *Maladies et symptômes en médecine chinoise*. Cada capítulo traz os padrões daquela queixa, com sintomas, língua, pulso, princípio e pontos.
+- **O questionário dirigido sai da lista de padrões:** cada padrão vira uma ou duas perguntas que o separam dos outros.
+- ⚠ O índice diz só onde está. **Os padrões não estão transcritos aqui.** Se o PDF abrir (veja Limites), leia a página e monte as perguntas a partir dela, citando volume e página. Se não abrir, dê o volume e a página e não invente os padrões.
+- A página do PDF é igual à impressa, menos no vol. 3 (PDF = impressa + 12) e no vol. 7 (PDF = impressa − 2).
 
 ### 6. Alertas
 
@@ -166,7 +201,13 @@ Coloque também nos alertas as armadilhas que a ficha marca com ⚠ e que se apl
 
 Entre nesta parte só se o terapeuta pedir ou se a ficha trouxer a conduta junto com a síndrome. Use o princípio e os pontos **exatamente como a ficha registra**: a conduta do Auteroche, os canais e pontos do Mai Jing (Pulso 7). A regra das 24 é "vazio se trata no par, plenitude se trata em si mesma". Cite a fonte e não invente pontos.
 
-Seleção de pontos além disso, Tung, fitoterapia e **dietoterapia** estão fora deste acervo; diga isso. Para protocolo de pontos Tung, a ferramenta é a skill `tung-terapeutica`.
+**Como entregar os pontos** (`acervo/tecnicas-do-tiago.md`). O terapeuta usa várias técnicas: MTC clássica pelos canais, Tung, auriculoterapia e craniopuntura. Ele escolhe caso a caso, pelo "caminho mais fácil, mais curto, por resultado mais óbvio".
+- Dê por padrão **os pontos dos canais clássicos**, como a ficha ou o livro registra, porque vêm com livro e página.
+- Diga que é **sugestão**, e ofereça numa linha o equivalente em outra técnica (Tung pela skill `tung-terapeutica`). Sem insistir e sem montar as quatro versões.
+- Nunca escreva que ele "trabalha com X".
+- O livro *Combinações dos Pontos de Acupuntura*, do Ross, serve de conferência, não de protocolo. Os pontos do Sionneau entram só lidos no livro, com volume e página.
+
+**Fitoterapia chinesa não entra** (princípio 6). **Dietoterapia** está fora deste acervo; diga isso.
 
 ## Formato da resposta
 
@@ -246,19 +287,27 @@ Leia só a ficha que o caso pede. Cada ficha tem de 130 a 260 linhas, começa pe
 | `references/zangfu/05-figado-e-vesicula-biliar.md` | pulso em corda, cefaleia, vertigem, irritabilidade, flanco, olhos, tremor e Vento, corrimento, medo e insegurança |
 | `references/zangfu/06-sindromes-complexas.md` | quando duas síndromes coexistem ou aparece sinal de segundo órgão: as 12 combinações |
 | `references/apendice-fontes-e-pendencias.md` | estado de cada fonte, conversão de página PDF ↔ livro, equivalências, pendências e correções desta versão |
+| `references/acervo/lingua-maciocia-vs-kirschbaum.md` | qualquer leitura de língua: o que vale da Kirschbaum e o que caiu com o Maciocia |
+| `references/acervo/ross-zang-fu.md` | onde fica cada assunto no livro do Ross; causas mistas; triagem dos Oito Princípios; perguntas-chave; tabelas de comparação (Vento, Umidade × Mucosidade) |
+| `references/acervo/sionneau-indice-sintomas.md` | queixa específica: volume e página no Sionneau, para o questionário dirigido |
+| `references/acervo/pi-wei-lun.md` | Baço fraco com calor junto, Fogo Yin, Estômago vazio causando sintoma longe dele |
+| `references/acervo/tecnicas-do-tiago.md` | antes de sugerir pontos ou técnica |
 
-As fichas citam arquivos que **não vieram** nesta skill: `../inspecao/…`, `../lingua/…` e a "ficha do interrogatório". Se a resposta depender deles, diga que a ficha não está disponível.
+As fichas citam arquivos que **não vieram** nesta skill: `../inspecao/…`, `../lingua/…` e a "ficha do interrogatório". As notas de acervo citam `anamnese.md`, `doencas-ocidentais.md` e `memoria/feedback.md`, que são da skill de prontuário. Se a resposta depender deles, diga que o arquivo não está disponível.
 
 ## Limites — o que está fora do acervo, por enquanto
 
 - **Ainda não fichado:**
-  - inspeção, língua e interrogatório (as fichas existem, mas não vieram)
+  - inspeção, língua e interrogatório (as fichas existem, mas não vieram; da língua há só as leituras da Kirschbaum em `acervo/`)
   - palpação do corpo (Auteroche, livro 234–236)
   - capítulos 5, 6 e 8 a 12 do Flaws
   - o índice completo do Mai Jing além das 24
-- **Autores do acervo que não entraram:** Sionneau, Deadman, Ping Chen e Michel Odoul.
-- **Fora do escopo desta skill:** seleção de pontos além do que a ficha registra, e **dietoterapia chinesa**. São as próximas frentes do assistente.
-- **PDFs do acervo:** os caminhos `C:\Users\NoteBook\…` citados nas fichas estão no computador do terapeuta. Cite a página do livro para ele conferir; não tente abrir.
+- **Autores do acervo que não entraram:** Deadman, Ping Chen e Michel Odoul. **Sionneau, Kirschbaum e *Pi Wei Lun* entraram como mapa** (onde está cada coisa e para que serve), sem transcrição.
+- **Fora do escopo desta skill:** seleção de pontos além do que a ficha ou o livro registra, e **dietoterapia chinesa**. São as próximas frentes do assistente.
+- **PDFs do acervo:** ficam no computador do terapeuta, em `C:\Users\NoteBook\Documents\Medicina Chinesa\Autores\…`; a Kirschbaum ainda está em `Desktop\Downloads Livros\`. Se a sessão roda nesse computador e o arquivo abre, confira na página indicada.
+  - Leem-se direto, pela camada de texto: Sionneau, Ross (a cópia `Zang Fu - Jeremy Ross.pdf`; a outra é escaneada), *Pi Wei Lun*, Kirschbaum e Mai Jing.
+  - Leem-se por imagem, porque são escaneados: Auteroche e o livro de pulso do Flaws.
+  - Se o arquivo não abrir, cite a página para ele conferir.
 
 ## Pendências que dependem do terapeuta
 
@@ -267,3 +316,5 @@ Mencione apenas quando afetarem o caso em análise:
 1. **Qual correspondência de pulso ele usa na clínica**, agora que o Mai Jing confirmou a leitura em dois níveis (Pulso 5 e 6, Apêndice).
 2. **AM = Vaso Concepção e DM = Vaso Governador** na notação do Auteroche. A leitura é coerente com todos os pontos citados, mas falta a legenda do livro (Apêndice).
 3. **"Tenso" no Ross = em corda (Xian)**, a confirmar no original inglês; e o "flutuante" do Ross no Sangue do Fígado vazio, provável erro de OCR (ZF 5, nota ²).
+4. **Fogo Yin:** a formulação do *Pi Wei Lun* (calor do vazio do Baço) e a da transcrição do Flaws ("fogo do Fígado de Li Dong-yuan e Zhu Dan-xi") ainda não foram conferidas uma contra a outra (Pulso 4 ③).
+5. **Língua:** esta versão da skill usa a Kirschbaum para ler a língua como sinal e mantém a língua do Auteroche dentro das síndromes. O arranjo é desta skill, e falta ele confirmar.

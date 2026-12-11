@@ -8,6 +8,12 @@
 | Bob Flaws | O Segredo do Diagnóstico Chinês pelo Pulso | escaneado. A Tabela 7.5, síndrome → pulso, está em todas as fichas |
 | Jeremy Ross | Zang Fu | tem texto, com OCR ruim. Conferir na imagem antes de citar |
 | Wang Shu-he | The Pulse Classic (Mai Jing), trad. Yang Shou-zhong | texto limpo, em inglês. A fonte original, do século III |
+| Philippe Sionneau e Lu Gang | Maladies et symptômes en médecine chinoise, 8 volumes | camada de texto; o vol. 3 é a edição inglesa da Blue Poppy. Entrou como índice de sintomas (acervo/sionneau-indice-sintomas.md), sem transcrição dos padrões |
+| Barbara Kirschbaum | Atlas of Chinese Tongue Diagnosis, vol. 1 | texto limpo. **A fonte de língua**, por decisão de 18/11/2026 (acervo/lingua-maciocia-vs-kirschbaum.md) |
+| Li Dong-yuan, trad. Bob Flaws | Treatise on the Spleen & Stomach (Pi Wei Lun) | camada de texto, em inglês. Entrou como mapa (acervo/pi-wei-lun.md): a teoria do Fogo Yin e o Baço na origem |
+| ⛔ Giovanni Maciocia | Tongue Diagnosis in Chinese Medicine | **não se usa**, nem como fonte nem como segunda opinião (decisão de 18/11/2026) |
+
+📌 **Jeremy Ross, qual cópia abrir:** `Zang Fu - Jeremy Ross.pdf`, que tem texto; a cópia `Jeremy Ross - Zang Fu.pdf` é escaneada. Página do livro ≈ PDF − 11 até o cap. 4 e ≈ PDF − 9 do cap. 5 em diante, mas a conta não é confiável: ache o trecho pelo texto (acervo/ross-zang-fu.md).
 
 ⚠ **O desvio de página do Auteroche muda conforme a região do livro**, porque ele foi digitalizado em paisagem e há trechos de página única no meio.
 
@@ -65,7 +71,7 @@ A tabela de correspondência em dois níveis (víscera no superficial, órgão n
 
 - **O índice completo do Mai Jing** além do capítulo das 24
 
-- 📌 **Sionneau e Deadman**, os outros dois autores do acervo, **não entraram neste estudo**
+- 📌 **Deadman** não entrou neste estudo. **O Sionneau entrou só como índice** (volume e página de cada queixa); os padrões de cada capítulo não estão transcritos
 
 - 📌 **Ping Chen e Michel Odoul**, que também estão na pasta Autores, **não entraram neste estudo**
 
@@ -93,3 +99,18 @@ Feitas ao transformar o compilado de 06/12/2026 em skill. As que mudam conteúdo
 8. **Apêndice** — acrescentadas a armadilha do "tenso" no Ross, a conferência da notação AM/DM e a lista do que não entrou.
 9. **Pulso 1 — "barreira esquerda em corda"** (blocos ③ e ⑧, escritos antes da decisão de 06/12) virou "posição 2 esquerda em corda", e o item ⑧.1 passou a falar em posição 1, 2 e 3. As tabelas que transcrevem o livro mantêm "polegar, barreira, pé", porque são a palavra do livro.
 10. **Pulso 2 — o título "PULSO DESLIZANTE (Hua)"** virou "PULSO ESCORREGADIO (Hua)", pela decisão de 06/12. Também foram desfeitos hifens quebrados da conversão do PDF (como "BP- 4" e "VC- 17") e separados os títulos F1, F2 e F3 do Vento do Fígado, que vinham colados ao texto.
+
+## Acréscimos de 11/12/2026
+
+Vieram da pasta `referencias` da skill `prontuario-receituario` cinco notas de acervo, copiadas para `acervo/`:
+
+1. **`lingua-maciocia-vs-kirschbaum.md`** — a decisão de não usar o Maciocia e as leituras da Kirschbaum (bordas sem lateralização por órgão, fissura central como hábito alimentar, marcas de dente graduadas, efeito da população). ⚠ **Nesta cópia foram retirados os nomes de três pacientes**, que estavam no original; a skill fica no GitHub e serve a qualquer caso.
+2. **`ross-zang-fu.md`** — o mapa do livro do Ross, as causas mistas, a triagem dos Oito Princípios e as perguntas-chave.
+3. **`sionneau-indice-sintomas.md`** — o índice dos 8 volumes do Sionneau, queixa por queixa, com a conta de página.
+4. **`pi-wei-lun.md`** — o Tratado do Baço e do Estômago, de Li Dong-yuan, e a teoria do Fogo Yin.
+5. **`tecnicas-do-tiago.md`** — as técnicas que ele usa e como entregar os pontos.
+
+Também nesta data:
+
+- **Pulso 4 ③** ganhou a remissão ao *Pi Wei Lun* e o aviso de que as duas formulações do Fogo Yin (calor do vazio do Baço × "fogo do Fígado de Li Dong-yuan e Zhu Dan-xi") ainda não foram conferidas.
+- **O que espera a palavra dele** ganhou dois itens, no SKILL.md: o Fogo Yin, e o arranjo de usar a Kirschbaum para a língua como sinal mantendo a língua do Auteroche dentro das síndromes.
