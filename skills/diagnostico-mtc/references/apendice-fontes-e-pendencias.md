@@ -9,7 +9,7 @@
 | Jeremy Ross | Zang Fu | tem texto, com OCR ruim. Conferir na imagem antes de citar |
 | Wang Shu-he | The Pulse Classic (Mai Jing), trad. Yang Shou-zhong | texto limpo, em inglês. A fonte original, do século III |
 | Philippe Sionneau e Lu Gang | Maladies et symptômes en médecine chinoise, 8 volumes | camada de texto; o vol. 3 é a edição inglesa da Blue Poppy. Entrou como índice de sintomas (acervo/sionneau-indice-sintomas.md), sem transcrição dos padrões |
-| Barbara Kirschbaum | Atlas of Chinese Tongue Diagnosis, vol. 1 | texto limpo. **A fonte de língua**, por decisão de 18/11/2026 (acervo/lingua-maciocia-vs-kirschbaum.md) |
+| Barbara Kirschbaum | Atlas of Chinese Tongue Diagnosis, vol. 1 | texto limpo. **A fonte de língua**, por decisão de 18/11/2026 (acervo/lingua-kirschbaum.md) |
 | Li Dong-yuan, trad. Bob Flaws | Treatise on the Spleen & Stomach (Pi Wei Lun) | camada de texto, em inglês. Entrou como mapa (acervo/pi-wei-lun.md): a teoria do Fogo Yin e o Baço na origem |
 | ⛔ Giovanni Maciocia | Tongue Diagnosis in Chinese Medicine | **não se usa**, nem como fonte nem como segunda opinião (decisão de 18/11/2026) |
 
@@ -75,7 +75,19 @@ A tabela de correspondência em dois níveis (víscera no superficial, órgão n
 
 - 📌 **Ping Chen e Michel Odoul**, que também estão na pasta Autores, **não entraram neste estudo**
 
-- 📌 **As fichas de inspeção, de língua e de interrogatório** existem (as fichas citam `../inspecao/01-shen-cor-e-corpo.md`, `../inspecao/02-partes-do-corpo.md`, `../inspecao/03-excrecoes-e-dedo-da-crianca.md`, `../lingua/02-forma-e-fissuras.md` e a "ficha do interrogatório"), mas **não vieram neste compilado**, e por isso não estão nesta skill
+- 📌 **As fichas de inspeção, de língua e de interrogatório** existem (as fichas citam `../inspecao/01-shen-cor-e-corpo.md`, `../inspecao/02-partes-do-corpo.md`, `../inspecao/03-excrecoes-e-dedo-da-crianca.md`, `../lingua/02-forma-e-fissuras.md` e a "ficha do interrogatório"), mas **não vieram neste compilado**, e por isso não estão nesta skill. Da língua há só as leituras da Kirschbaum (`acervo/`); do interrogatório veio o questionário de anamnese revisado (`interrogatorio/`), não a ficha completa do capítulo
+
+- 📌 **Sionneau, Kirschbaum e *Pi Wei Lun* entraram como mapa** (onde está cada coisa e para que serve), sem transcrição
+
+- **Fora do escopo desta skill:** seleção de pontos além do que a ficha ou o livro registra, e **dietoterapia chinesa**. São as próximas frentes do assistente
+
+## PDFs do acervo
+
+Ficam no computador do terapeuta, em `C:\Users\NoteBook\Documents\Medicina Chinesa\Autores\…`. A Kirschbaum ainda está em `Desktop\Downloads Livros\`. Se a sessão roda nesse computador e o arquivo abre, confira na página indicada.
+
+- **Leem-se direto, pela camada de texto:** Sionneau, Ross (a cópia `Zang Fu - Jeremy Ross.pdf`; a outra é escaneada), *Pi Wei Lun*, Kirschbaum e Mai Jing.
+- **Leem-se por imagem, porque são escaneados:** Auteroche e o livro de pulso do Flaws.
+- **Se o arquivo não abrir,** cite a página para ele conferir.
 
 ## O que espera a palavra dele
 
@@ -84,6 +96,14 @@ A tabela de correspondência em dois níveis (víscera no superficial, órgão n
 2. 🔴 **Confirmar que, na notação de pontos do Auteroche, AM = Vaso Concepção e DM = Vaso Governador. ⚠ É leitura minha, não está escrito no livro, e todos os pontos citados nestas fichas dependem disso.**
 
    📌 *Conferência acrescentada em 10/12/2026, que reforça a leitura mas não substitui a confirmação:* todos os números citados com AM e DM caem em pontos coerentes com a indicação — 26 DM = VG-26 (Renzhong) para síncope · 20 DM = VG-20 (Baihui) · 14 DM = VG-14 (Dazhui) para Calor · 15 DM = VG-15 (Yamen) para abrir os orifícios · 4 AM + 8 AM = VC-4 (Guanyuan) + VC-8 (Shenque) para "fazer voltar o Yang", e o VC-8 é classicamente ponto só de moxa, o que bate com a indicação de moxa · 14 AM = VC-14 · 17 AM = VC-17. ⬜ **A confirmação definitiva é a legenda de notação do próprio livro**, que deve estar na introdução ou no capítulo de pontos.
+
+3. **"Tenso" no Ross = em corda (Xian)**, a confirmar no original inglês; e o "flutuante" do Ross no Sangue do Fígado vazio, provável erro de OCR (ZF 5, nota ²).
+
+4. **Fogo Yin:** a formulação do *Pi Wei Lun* (calor do vazio do Baço) e a da transcrição do Flaws ("fogo do Fígado de Li Dong-yuan e Zhu Dan-xi") ainda não foram conferidas uma contra a outra (Pulso 4 ③).
+
+5. **Língua:** a skill usa a Kirschbaum para ler a língua como sinal e mantém a língua do Auteroche dentro das síndromes. O arranjo é da skill, e falta ele confirmar.
+
+6. **Vida sexual no questionário:** a leitura espera o Ross, *Zang Fu*, cap. 4 (PDF págs. 50 a 52), a ser transcrito numa sessão no computador dele, onde o PDF abre pela camada de texto (bloco 9.3, em `interrogatorio/01-dez-perguntas.md`).
 
 ## Correções desta versão (10/12/2026)
 
@@ -104,7 +124,7 @@ Feitas ao transformar o compilado de 06/12/2026 em skill. As que mudam conteúdo
 
 Vieram da pasta `referencias` da skill `prontuario-receituario` cinco notas de acervo, copiadas para `acervo/`:
 
-1. **`lingua-maciocia-vs-kirschbaum.md`** — a decisão de não usar o Maciocia e as leituras da Kirschbaum (bordas sem lateralização por órgão, fissura central como hábito alimentar, marcas de dente graduadas, efeito da população). ⚠ **Nesta cópia foram retirados os nomes de três pacientes**, que estavam no original; a skill fica no GitHub e serve a qualquer caso.
+1. **`lingua-kirschbaum.md`** — a decisão de não usar o Maciocia e as leituras da Kirschbaum (bordas sem lateralização por órgão, fissura central como hábito alimentar, marcas de dente graduadas, efeito da população). ⚠ **Nesta cópia foram retirados os nomes de três pacientes**, que estavam no original; a skill fica no GitHub e serve a qualquer caso.
 2. **`ross-zang-fu.md`** — o mapa do livro do Ross, as causas mistas, a triagem dos Oito Princípios e as perguntas-chave.
 3. **`sionneau-indice-sintomas.md`** — o índice dos 8 volumes do Sionneau, queixa por queixa, com a conta de página.
 4. **`pi-wei-lun.md`** — o Tratado do Baço e do Estômago, de Li Dong-yuan, e a teoria do Fogo Yin.
@@ -117,7 +137,7 @@ Também nesta data:
 
 ## Acréscimo de 11/12/2026: o questionário de anamnese
 
-Entrou **`interrogatorio/questionario-de-anamnese.md`**, a versão de consulta do questionário de anamnese do terapeuta, revisado nesta data.
+Entrou **`interrogatorio/questionario-de-anamnese.md`** (em 12/12/2026 dividido em quatro arquivos; ver abaixo), a versão de consulta do questionário de anamnese do terapeuta, revisado nesta data.
 
 **Bases:**
 - Auteroche, cap. II, O Interrogatório (livro 183–208);
@@ -134,3 +154,36 @@ Entrou **`interrogatorio/questionario-de-anamnese.md`**, a versão de consulta d
 - **Pendente:** a leitura da vida sexual, que espera o Ross, cap. 4 (PDF págs. 50 a 52), numa sessão no computador dele.
 
 **Arquivos de uso clínico:** existem três documentos, todos fora deste repositório e com a mesma numeração de blocos: o formulário, o guia de leitura e o guia de sessão.
+
+## Reorganização de 12/12/2026
+
+O `SKILL.md` foi enxugado de 326 para 213 linhas. Ficaram nele só as regras que valem em toda resposta, o fluxo em passos curtos, as perguntas (triagem e desempate), o formato e o mapa.
+
+**O detalhe de cada passo foi para arquivos próprios, com o mesmo texto:**
+
+| Arquivo | Conteúdo |
+|---|---|
+| `fluxo/ler-o-pulso.md` | equivalências entre autores, a armadilha do "tenso", o que se desconta, a leitura e o pulso esperado |
+| `fluxo/ler-a-lingua.md` | a língua pela Kirschbaum |
+| `fluxo/montar-hipoteses.md` | aforismos, segundo órgão, ranqueamento |
+| `fluxo/alertas.md` | sinais de gravidade e armadilhas |
+| `fluxo/exemplo-de-resposta.md` | o exemplo de resposta |
+| `pontos/como-entregar-pontos.md` | princípio de tratamento e pontos |
+
+**Limites e pendências:** passaram para este apêndice.
+
+**Nota de língua renomeada:** `acervo/lingua-maciocia-vs-kirschbaum.md` passou a se chamar `acervo/lingua-kirschbaum.md`. O conteúdo, que registra a decisão, não mudou.
+
+**O questionário foi dividido em quatro arquivos:**
+- `interrogatorio/00-indice.md`: origem e como usar;
+- `interrogatorio/01-dez-perguntas.md`: blocos 1 a 10;
+- `interrogatorio/02-mulheres-homens-criancas.md`: blocos 11 a 13;
+- `interrogatorio/03-orgaos-exame-triagem.md`: por órgão, exame direto e triagem.
+
+**Por decisão dele, saíram do `SKILL.md` duas regras negativas:**
+- **o autor de língua que não se usa:** o nome dele não aparece mais nas instruções;
+- **as fórmulas de fitoterapia chinesa.**
+
+Ficou uma linha de proteção onde o erro aconteceria:
+- **Em `fluxo/ler-a-lingua.md`:** as três leituras de língua que caíram, sem o nome do autor. Elas aparecem fácil como "conhecimento geral".
+- **Em `pontos/como-entregar-pontos.md`:** a nota de que as fórmulas dos livros não entram na resposta, porque o Sionneau e o Ross as trazem junto dos padrões.

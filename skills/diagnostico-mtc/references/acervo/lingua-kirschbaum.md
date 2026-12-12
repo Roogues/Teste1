@@ -1,6 +1,6 @@
 # Língua — Maciocia × Kirschbaum: onde eles divergem
 
-> 📥 Veio da skill `prontuario-receituario` (pasta `referencias`), em 11/12/2026. Os ajustes feitos nesta cópia estão marcados com *(nesta cópia)*.
+> 📥 Veio da skill `prontuario-receituario` (pasta `referencias`), em 11/12/2026. Os ajustes feitos nesta cópia estão marcados com *(nesta cópia)*. *(nesta cópia: o arquivo foi renomeado em 12/12/2026; antes, `lingua-maciocia-vs-kirschbaum.md`)*
 
 Comparação pedida por ele em 18/11/2026, por áudio, ao mandar incluir o Maciocia
 no acervo:
