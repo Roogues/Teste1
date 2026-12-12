@@ -14,7 +14,7 @@ O mesmo pulso aparece com nomes diferentes nos livros. Sem esta tabela, a skill 
 | tenso (Jin), no Auteroche | **apertado** no Flaws, **duro** no Ross |
 | escorregadio (Hua) | deslizante |
 
-⚠ **A armadilha do "tenso":** no **Ross**, "tenso" é o pulso **em corda (Xian)**, e não o Jin do Auteroche. Ao citar o Ross, escreva "em corda" e anote que no livro está "tenso". (Leitura ainda a confirmar no original inglês.)
+⚠ **A armadilha do "tenso":** no **Ross**, "tenso" é o pulso **em corda (Xian)**, e "duro" é o tenso (Jin). Ao citar o Ross, escreva "em corda". Fechado em 12/12/2026: o Ross põe "tenso" em todo padrão do Fígado, até no Fogo, onde um pulso de frio não faria sentido; o Flaws põe "em corda" nas mesmas linhas; e no Mai Jing o tenso indica frio e dor (Livro 1, págs. 16 e 19; Livro 2, pág. 35).
 
 ## Antes de ler: descontar o que é normal
 
@@ -40,15 +40,23 @@ Fontes: Pulso 1 ⑥ ⑦; Pulso 2 ⑧.
   | Pulmão | superficial | é o Qi |
 
 - **Três profundidades:** superficial é Qi, média é Sangue, profunda é Essência (Ross, Pulso 5 ②a).
-- **Dois níveis por posição:** a víscera (Fu) no superficial e o órgão (Zang) no profundo. Essa leitura tem fonte clássica no Mai Jing (Pulso 6 ①).
-  - Quando o achado for vazio ou cheio num nível de uma posição, consulte **as 24 combinações do Mai Jing** (Pulso 7). Elas trazem os sintomas e o canal a tratar.
-  - ⬜ Qual correspondência o terapeuta usa na clínica ainda está pendente. Apresente a leitura em dois níveis como possibilidade, com a fonte.
+- **Cada posição se lê na sua profundidade natural** (decidido em 12/12/2026). Mai Jing, Livro 1, cap. 6 (pág. 9): 3 feijões de pressão = Pulmão, 6 = Coração, 9 = Baço, 12 = Fígado, até o osso = Rim; cap. 9: "coração e pulmão são flutuantes… rins e fígado são ambos profundos". O Ross diz o mesmo pela tendência de cada órgão.
+  - Posição 1 no superficial; posição 2 direita no meio; **posição 2 esquerda e posição 3 no fundo** (o Fígado vai fundo, com o Rim).
+  - Posição 1 sem força no fundo é o normal. Posição 3 com força no superficial é o achado.
+- **Dois níveis por posição** (Fu no superficial, Zang no profundo; Mai Jing, Livro 2, cap. 1, e Auteroche pág. 215) **não nomeiam Fu sozinhos.** O Ross e o Flaws contestam a tabela, e ela se choca com o Livro 1 na posição 1. O Fu se nomeia pelo sintoma.
+  - As 24 combinações do Mai Jing (Pulso 7) servem de consulta para os sintomas de um vazio ou cheio num nível, e valem só se o sintoma bater.
+  - ⚠ Na tradução do Mai Jing em português, "órgão" é Fu e "víscera" é Zang, o contrário do uso comum.
+- **Fígado: fino ou rápido** (decidido em 12/12/2026, desempate pelo Mai Jing):
+  - em corda e rápido, língua vermelha → Yang ou Fogo do Fígado;
+  - em corda, fino e rápido, língua vermelha com pouco revestimento → falta Yin embaixo e o Yang sobe; aqui se alimenta o Yin;
+  - em corda e fino, sem rapidez, língua pálida, cãibra ou tendão que repuxa → o Sangue não está chegando ao Fígado ("quando o vaso do fígado não recebe nutrição, os tendões se contraem", Livro 3, pág. 55). Antes de nutrir, pergunte por que não chega: Baço que não produz, perda de sangue, Qi que não move.
+  - ⚠ Em corda, fino e longo, na primavera, é pulso normal (pág. 54). Doença é "muito em corda, com pouco estômago" (pág. 53).
 - **Ritmo irregular** (atado, acelerado, periódico): decida por duas perguntas. A parada é regular? O pulso é rápido ou lento? (Pulso 2 ⑦)
 
 ## Conferir pelo pulso esperado
 
 Para cada hipótese, compare o pulso sentido com **o pulso esperado da síndrome**, uma leitura só (SKILL.md, princípio 2):
-- **Nas fichas por síndrome** (`../zangfu/baco-estomago/`), é a linha "Pulso" da ficha. Ela já junta o Auteroche e o Flaws (Tab. 7.5).
+- **Nas fichas por síndrome** (`../zangfu/coracao-intestino-delgado/` e `../zangfu/baco-estomago/`), é a linha "Pulso" da ficha. Ela já junta o Auteroche e o Flaws (Tab. 7.5).
 - **Nas fichas de órgão ainda inteiras**, é a conclusão da tabela de conferência (Auteroche, Flaws Tab. 7.5, Ross). A Tab. 17.4 do Ross, do Fígado, está em Pulso 5 e na ZF 5.
 
 **Se pulso e sintoma não batem:**
@@ -57,7 +65,8 @@ Para cada hipótese, compare o pulso sentido com **o pulso esperado da síndrome
 - **Em caso crônico por deficiência, não espere o pulso do livro**; o próprio Flaws avisa. A outra saída é o mecanismo do **Fogo Yin** (Pulso 4 ③). As duas leituras não se excluem.
   - O Fogo Yin vem do *Pi Wei Lun* de Li Dong-yuan (`../acervo/pi-wei-lun.md`). É o calor que nasce do vazio do Baço, em paciente cansado que come mal, e que piora quando se tenta apagá-lo com frio.
   - Pense nele quando o caso não fecha porque tem vazio e calor juntos.
-  - ⬜ A formulação do *Pi Wei Lun* e a da transcrição do Flaws ainda não foram conferidas uma contra a outra.
+  - 🔑 **Em corda e rápido com sinais de vazio do Baço** (cansaço que piora com esforço, fezes moles, pouco apetite): pense em Fogo Yin antes de Fogo do Fígado (*Pi Wei Lun*, págs. 51–52). O princípio é fortificar o Baço e fazer subir o claro; refrescar e drenar piora (pág. 86).
+  - O livro de pulso do Flaws chama o mesmo fogo de "fogo do Fígado de Li Dong-yuan e Zhu Dan-xi". Não há contradição: o *Pi Wei Lun* põe a origem no Baço e o fogo subindo do aquecedor inferior, e o próprio Flaws, no comentário (pág. 83), lista a depressão do Fígado entre os mecanismos. Conferido em 12/12/2026.
 - **Prognóstico pela concordância:** doença aguda pede pulso forte, e crônica pede pulso fraco. O contrário é ruim (Pulso 3 ④).
 
 ## As fichas de pulso

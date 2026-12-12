@@ -9,7 +9,7 @@
   - F recebeu a entrada do Flaws "retenção de umidade-calor no Baço: macio, fino".
   - A linha de pulso da Figura 32 (bloco ④) saiu embaralhada na transcrição e não foi usada. Valeu a coluna Auteroche da conferência ⑤.
 - **Ficou fora das fichas de consulta:** a tabela de conferência ⑤, a frase "o capítulo mais usado na clínica dele" e as observações escritas em primeira pessoa.
-- **Pendentes:** a ficha original não registra o princípio de tratamento de **F (Umidade-Calor)** nem de **J (Yin do Estômago)**. As duas fichas de consulta marcam ⬜ e mandam conferir no livro.
+- **F e J:** a ficha original não registra o princípio de tratamento de **F (Umidade-Calor)** nem de **J (Yin do Estômago)**. Em 12/12/2026 ele aprovou uma síntese, feita com as frases do Auteroche nas síndromes vizinhas e o *Pi Wei Lun* (págs. 66 e 240–241). Quando o Atlas abrir, confere-se.
 
 ---
 

@@ -121,7 +121,7 @@ Olhando as 24 condutas juntas, aparece um padrão único:
 
 | Sintoma do Mai Jing | Onde já está |
 |---|---|
-| afta na boca na posição 1 esq. profunda | Fogo do Coração descendo ao ID — ../zangfu/01-coracao-e-intestino-delgado.md |
+| afta na boca na posição 1 esq. profunda | Fogo do Coração descendo ao ID — ../zangfu/coracao-intestino-delgado/e-fogo-do-coracao.md |
 | calor nas palmas e nas solas | vazio de Yin, o Wu Xin Fan Re — mesma ficha |
 | peso no corpo, diarreia, sem vontade de mexer os membros | Qi do Baço vazio — ../zangfu/baco-estomago/a-qi-vazio.md |
 | regurgitação ácida e frio no estômago | Frio no Estômago — ../zangfu/baco-estomago/g-frio-no-estomago.md |

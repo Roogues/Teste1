@@ -81,7 +81,7 @@
 
 3. 🔴 **Na posição 3 direita, o clássico dá três nomes para a mesma coisa:** infant door, life gate (Ming Men) e **triple burner**. **O que ele nunca põe ali é Mestre do Coração. E a Figura 19 do Auteroche confere com o original.**
 
-📌 **Então a divergência tinha três partes e, depois da correção, sobrou meia. ⬜ A decisão sobre o que ele usa na clínica continua sendo dele.**
+📌 **Então a divergência tinha três partes e, depois da correção, sobrou meia. ** ✅ **Decidido em 12/12/2026:** o próprio Mai Jing tem as duas leituras. O Livro 1 (caps. 6 e 9) põe Pulmão e Coração no superficial, Baço no meio, Fígado e Rim no fundo; o Livro 2, cap. 1, põe o Fu no superficial de cada posição. Elas se chocam na posição 1. Vale o Livro 1, com o Ross e o Flaws: cada posição se lê na sua profundidade natural, e o Fu se nomeia pelo sintoma.
 
 ## ③ 🔑 A PORTA DO INFANTE, por inteiro
 
@@ -148,7 +148,7 @@
 | 2 dir., superficial, vazio (Estômago ausente) | regurgitação ácida, dor de cabeça, frio no estômago |
 | 3 dir., profundo, vazio (Rim ausente) | pés gelados, qi subindo e doendo no peito, sonhos de mergulhar na água, sono com pesadelo |
 
-🔑 **Repare como bate com o que a gente já fichou:** calor nas palmas e nas solas é vazio de Yin (ficha ../zangfu/01-coracao-e-intestino-delgado.md) · afta na boca é Coração · zumbido e surdez é Rim (ficha ../inspecao/02-partes-do-corpo.md) · peso no corpo e diarreia é Baço.
+🔑 **Repare como bate com o que a gente já fichou:** calor nas palmas e nas solas é vazio de Yin (ficha ../zangfu/coracao-intestino-delgado/d-yin-vazio.md) · afta na boca é Coração · zumbido e surdez é Rim (ficha ../inspecao/02-partes-do-corpo.md) · peso no corpo e diarreia é Baço.
 
 ## ⑤ O QUE FICA, NA PRÁTICA
 

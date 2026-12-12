@@ -4,7 +4,7 @@ Este documento junta **treze fichas**, escritas em 05 e 06 de dezembro de 2026, 
 
 Cada ficha foi montada do mesmo jeito: o que o **Auteroche** diz, conferido contra o **Bob Flaws**, o **Jeremy Ross** e, onde cabia, o **Mai Jing**. Onde os autores divergem, a divergência está escrita, com a página de cada um, e **não foi resolvida por conta própria**.
 
-📌 *Desde 12/12/2026, a resposta usa a leitura já sintetizada e não apresenta divergência (SKILL.md, princípio 2). As conferências ficam como registro interno. O Baço e o Estômago já estão divididos por síndrome em `zangfu/baco-estomago/`, e a ficha original foi para `interno/`.*
+📌 *Desde 12/12/2026, a resposta usa a leitura já sintetizada e não apresenta divergência (SKILL.md, princípio 2). As conferências ficam como registro interno. O Coração e o Intestino Delgado (`zangfu/coracao-intestino-delgado/`) e o Baço e o Estômago (`zangfu/baco-estomago/`) já estão divididos por síndrome, e as fichas originais foram para `interno/`.*
 
 ## O que cada marca quer dizer
 

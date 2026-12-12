@@ -1,4 +1,17 @@
-<!-- Zang Fu · FICHA 1 -->
+<!-- Zang Fu · FICHA 1 · ORIGINAL, MATERIAL INTERNO -->
+> ⛔ **Material interno de manutenção. Não se lê para responder caso.** A versão de consulta é a pasta `../zangfu/coracao-intestino-delgado/`: um índice e uma ficha por síndrome. Esta ficha fica aqui com a conferência entre autores, para quem for mexer na skill.
+
+## Como esta ficha virou a pasta coracao-intestino-delgado/ (12/12/2026)
+
+- **Doze fichas (A a L):** as oito síndromes do órgão, as duas do meridiano Shou Shao Yin e as duas da víscera Intestino Delgado. O que só a Figura 31 dá (desejo de dormir, movimentos da língua, ofuscação da vista, para onde caminha) foi para a ficha correspondente.
+- **O pulso de cada ficha é uma leitura só**, tirada da conferência ⑤, que não tinha divergência. No Fogo e Mucosidades (G), o Auteroche dá "em corda, escorregadio, cheio" e o Flaws "escorregadio, rápido": a ficha junta os dois.
+- **Os pontos da conduta do livro ficaram aqui**, fora das fichas, como no Baço-Estômago: os pontos vão para a skill de pontos.
+- **Alertas acrescentados** nas fichas: estágio crítico do Yang, perda dos sentidos, dor no peito que irradia ao braço, hematúria e escroto inchado vão para atendimento ou exame médico.
+- **Pendentes:** a ficha original não registra o princípio de tratamento da **Estase do Sangue do Coração (H)** nem do **Qi do Intestino Delgado doloroso (L)**. As duas fichas marcam ⬜.
+- **Ficou fora das fichas de consulta:** a notação dos pontos (bloco ⓪b, que segue no apêndice), a tabela de conferência ⑤, a linha embaralhada "Relação com outros órgãos" da Figura 31 e as observações em primeira pessoa.
+
+---
+
 # Zang Fu 1 — Coração e Intestino Delgado
 
 **Fonte principal:** Auteroche, **cap. III, livro págs. 295 a 303** (PDF 208 a 213), **com as Figuras 29 e 30**. Lido por imagem em 06/12/2026. **Cruzado com:** Flaws, Tabela 7.5 · Ross, cap. 17.

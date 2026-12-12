@@ -47,7 +47,7 @@ Ele dá a correspondência mais corrente e, **em seguida, uma segunda**, que des
 | Ross | 🔴 rejeita. Chama de diagrama inglês nascido de informação inadequada |
 | Flaws | 🔴 não usa. Diz que a profundidade não separa Zang de Fu |
 
-👉 **Dois contra um, e os dois que rejeitam são os mais recentes. 🔴 MAS QUEM DECIDE É ELE.** A correspondência de dois níveis é a que muita escola brasileira ensina, e ele tem 20 anos de prática. 📌 **Levado a ele em 06/12/2026. ⬜ Aguardando decisão.**
+👉 **Dois contra um, e os dois que rejeitam são os mais recentes. 🔴 MAS QUEM DECIDE É ELE.** A correspondência de dois níveis é a que muita escola brasileira ensina, e ele tem 20 anos de prática. 📌 **Levado a ele em 06/12/2026.** ✅ **Decidido em 12/12/2026:** cada posição se lê na sua profundidade natural (Mai Jing, Livro 1, caps. 6 e 9, que diz o mesmo que o Ross), e a tabela de dois níveis não nomeia Fu sozinha (`../fluxo/ler-o-pulso.md`).
 
 ## ② O QUE O ROSS ACRESCENTA, E OS OUTROS NÃO TÊM
 
@@ -135,13 +135,13 @@ Ele dá a correspondência mais corrente e, **em seguida, uma segunda**, que des
 
 **E na Tabela 17.4, Deficiência de Sangue do Fígado:** o Ross diz **"tenso, fraco, flutuante"**, o Flaws diz **"em corda, fino"**.
 
-⚠ **A edição brasileira do Ross tem OCR ruim e traduções trocadas.** "Flutuante" onde se esperaria "fino" **pode ser erro do livro, não do autor.** Não dá para fechar sem o original em inglês.
+⚠ **Não é erro de OCR** (corrigido em 12/12/2026): o OCR troca letras (fi por fl), e transformaria "fino" em "flno", nunca em "flutuante". A palavra está impressa. O mais provável é a tradução: "flutuante" aparece em três células onde os outros autores dão três pulsos diferentes (escorregadio, áspero, fino), e o próprio Ross põe o Sangue na profundidade média. Fecha-se na imagem da cópia escaneada e no original em inglês.
 
 👉 **Enquanto não se confirma, eu uso FINO** — é o que **dois** autores dizem e é o que a explicação fisiológica sustenta (sangue que não enche o vaso dá vaso **fino**, não **superficial**). 📌 **Dito a ele em 06/12/2026.**
 
 ## ⑤ O QUE FICA, NA PRÁTICA
 
-1. 🔴 **A tabela de dois níveis (Fu superficial, Zang profundo) está contestada por dois dos três autores. Decisão dele, pendente.**
+1. ✅ **A tabela de dois níveis (Fu superficial, Zang profundo) não nomeia Fu sozinha.** Decidido em 12/12/2026: cada posição se lê na sua profundidade natural (Mai Jing, Livro 1, caps. 6 e 9), e o Fu se nomeia pelo sintoma (`../fluxo/ler-o-pulso.md`).
 
 2. 🔑 **São TRÊS profundidades, não duas:** superficial é **Qi**, média é **Sangue**, profunda é **Essência**.
 

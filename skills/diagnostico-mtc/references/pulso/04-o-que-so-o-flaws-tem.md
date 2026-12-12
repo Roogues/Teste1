@@ -194,7 +194,7 @@ Para doença crônica complexa, a teoria que ele usa é a do **fogo do Fígado d
 
 🔑 **O mecanismo:** há deficiência de yang do Rim (o frio extremo das mãos e pés o prova), **mas a face está avermelhada e o pulso está flutuante** — o oposto do esperado. **O Rim enfraquece e o qi sobe.**
 
-🔗 *Acrescentado em 11/12/2026:* **a teoria do Fogo Yin vem do *Pi Wei Lun* de Li Dong-yuan**, que também está no acervo (ficha ../acervo/pi-wei-lun.md). Lá ela aparece como **calor que nasce do vazio do Baço**; nesta transcrição do Flaws, como "fogo do Fígado de Li Dong-yuan e Zhu Dan-xi". ⬜ **As duas formulações não foram conferidas uma contra a outra.** Antes de usar uma delas, conferir no cap. 14 do livro do pulso e no *Pi Wei Lun*.
+🔗 *Acrescentado em 11/12/2026:* **a teoria do Fogo Yin vem do *Pi Wei Lun* de Li Dong-yuan**, que também está no acervo (ficha ../acervo/pi-wei-lun.md). Lá ela aparece como **calor que nasce do vazio do Baço**; nesta transcrição do Flaws, como "fogo do Fígado de Li Dong-yuan e Zhu Dan-xi". ✅ **Conferidas em 12/12/2026: são o mesmo fogo.** O *Pi Wei Lun* (págs. 81–87) põe a origem no vazio do Baço e o fogo subindo do aquecedor inferior; o comentário do Flaws no mesmo livro (pág. 83) lista a depressão do Fígado entre os cinco mecanismos. Em corda e rápido com vazio do Baço → pense em Fogo Yin (págs. 51–52); fortificar o Baço e subir o claro, porque refrescar e drenar piora (pág. 86).
 
 ### ⚠ E ele é honesto sobre o que isso significa
 

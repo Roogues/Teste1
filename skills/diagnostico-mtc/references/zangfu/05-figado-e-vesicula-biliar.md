@@ -214,15 +214,15 @@
 | Vazio da Vesícula Biliar (mucosidades) | em corda, escorregadio | em corda ("depressão da Vesícula Biliar com fleuma") | — |
 | tendência geral do Fígado | — | — | 🔑 TENSO — "porque o Fígado perde a soltura" |
 
-¹ ⚠ **No Ross, "tenso" é o pulso EM CORDA (Xian).** É assim que este material sempre leu a Tabela 17.4 (ficha ../pulso/05-o-ross-e-as-divergencias.md: "o Fígado tende a ser tenso"). E o pulso tenso do Auteroche (Jin) aparece no Ross como **"duro"** (ficha 03-pulmao-e-intestino-grosso.md, bloco ④). Então a mesma palavra, "tenso", quer dizer Xian no Ross e Jin no Auteroche. ⬜ Leitura a confirmar no original inglês do Ross (wiry × tight).
+¹ ⚠ **No Ross, "tenso" é o pulso EM CORDA (Xian).** É assim que este material sempre leu a Tabela 17.4 (ficha ../pulso/05-o-ross-e-as-divergencias.md: "o Fígado tende a ser tenso"). E o pulso tenso do Auteroche (Jin) aparece no Ross como **"duro"** (ficha 03-pulmao-e-intestino-grosso.md, bloco ④). Então a mesma palavra, "tenso", quer dizer Xian no Ross e Jin no Auteroche. ✅ Fechado em 12/12/2026: o Ross usa "tenso" até no Fogo do Fígado, onde um pulso de frio não faria sentido, e o Flaws põe "em corda" nas mesmas linhas.
 
-² ⚠ **Provável erro de OCR ou de tradução da edição brasileira do Ross** (ficha ../pulso/05-o-ross-e-as-divergencias.md, bloco ④). Enquanto não se confirma, vale **FINO**, que é o que o Auteroche e o Flaws dizem.
+² ⚠ **Provável problema de tradução da edição brasileira do Ross** (não é OCR: o OCR troca letras, não cria "flutuante" a partir de "fino") (ficha ../pulso/05-o-ross-e-as-divergencias.md, bloco ④). Enquanto não se confirma, vale **FINO**, que é o que o Auteroche e o Flaws dizem.
 
 ✅ **O denominador comum se mantém nas três fontes: TODA síndrome de Fígado tem pulso EM CORDA** (no Ross, "tenso"). O que muda é o que vem junto — **rápido é Fogo, fino é vazio por baixo, escorregadio é umidade, profundo ou retardado é Frio**.
 
 ⚠ **Duas diferenças reais, que a versão anterior da tabela escondia:**
 
-1. **Vento por Yang do Fígado:** o Auteroche dá **em corda e FINO** (F1, o vazio de Yin por baixo); o Flaws dá **em corda e RÁPIDO**. Não é contradição de fundo — o Auteroche descreve o Yang subindo sobre o Yin vazio, e na Subida do Yang (E) ele mesmo dá "em corda, fino e rápido" —, mas é o tipo de detalhe que muda a conduta: o fino puxa para alimentar o Yin.
+1. **Vento por Yang do Fígado:** o Auteroche dá **em corda e FINO** (F1, o vazio de Yin por baixo); o Flaws dá **em corda e RÁPIDO**. Não é contradição de fundo — o Auteroche descreve o Yang subindo sobre o Yin vazio, e na Subida do Yang (E) ele mesmo dá "em corda, fino e rápido" —, mas é o tipo de detalhe que muda a conduta. ✅ **Decidido em 12/12/2026, desempate pelo Mai Jing** (`../fluxo/ler-o-pulso.md`, "Fígado: fino ou rápido"): em corda e rápido com língua vermelha é Yang ou Fogo; em corda, fino e rápido com pouco revestimento é Yin de menos com Yang subindo, e aí se alimenta o Yin; em corda e fino, sem rapidez, com língua pálida, é Sangue que não chega ao Fígado, e antes de nutrir pergunta-se por que não chega.
 2. **Sangue do Fígado no Ross:** "flutuante" onde os outros dois dizem fino. Ver a nota ².
 
 ## ⑥ O QUE FICA, NA PRÁTICA

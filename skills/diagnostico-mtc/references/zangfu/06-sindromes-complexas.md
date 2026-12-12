@@ -222,4 +222,4 @@
 
 - **os pontos são outros**
 
-🔗 **As seis fichas dos Zang Fu:** 01-coracao-e-intestino-delgado.md · baco-estomago/00-indice.md · 03-pulmao-e-intestino-grosso.md · 04-rim-e-bexiga.md · 05-figado-e-vesicula-biliar.md · **esta**.
+🔗 **As seis fichas dos Zang Fu:** coracao-intestino-delgado/00-indice.md · baco-estomago/00-indice.md · 03-pulmao-e-intestino-grosso.md · 04-rim-e-bexiga.md · 05-figado-e-vesicula-biliar.md · **esta**.

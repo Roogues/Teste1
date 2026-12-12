@@ -29,4 +29,6 @@
 
 **Para onde caminha** (Figura 32): estagnação do Qi do Fígado.
 
-**Princípio de tratamento:** ⬜ a ficha de origem não registrou o desta síndrome. Confira no Auteroche, livro págs. 309–317 (PDF 216–220), antes de escrever.
+**Princípio de tratamento:** refrescar o Calor e dissolver a Umidade, harmonizando o Baço e o Estômago, sem esfriar demais o Centro.
+- Síntese aprovada pelo terapeuta em 12/12/2026, com as frases do próprio Auteroche nas síndromes vizinhas (Umidade-Calor da Bexiga; Frio-Umidade do Baço) e o *Pi Wei Lun*, págs. 240–241: purgar com amargo e frio deixou o Estômago "duplamente vazio".
+- A ficha de origem não registrou o princípio. Quando o Atlas abrir, confere-se no Auteroche, livro págs. 309–317.

@@ -12,7 +12,16 @@
 - **Fissura central:** é do Estômago e vem de **hábito alimentar**. Some quando o hábito muda.
 - **Marcas de dente:** quanto mais fundas e nítidas, mais sério o vazio do Qi de Estômago e Baço, **e do Yang de Baço e Rim**. Marcas desiguais, de um lado só, apontam o lado do corpo.
 - **A população muda o que se vê:** fora da China, fissura por vazio de Yin é comum, e revestimento grosso e gorduroso é menos comum que nos atlas chineses.
-- **A língua dentro de cada síndrome** das fichas Zang Fu é a descrição do Auteroche, e continua valendo como parte do quadro. ⬜ Se num caso uma leitura do Auteroche e uma da Kirschbaum se chocarem, siga a Kirschbaum, que é a fonte de língua, e diga o choque numa linha em "Fora do acervo / pendências".
+- **A língua dentro de cada síndrome** das fichas Zang Fu é a descrição do Auteroche, e continua valendo como parte do quadro.
+
+## Onde o Auteroche e a Kirschbaum se encontram
+
+Leituras decididas pelo terapeuta em 12/12/2026:
+
+- **Revestimento espesso e gorduroso:** quando aparece, confirma Umidade, mucosidade ou alimento parado. **Quando falta, não exclui**, porque fora da China ele é menos comum (Kirschbaum). Decide o sintoma-chave: nojo do alimento e arroto ácido na estagnação de alimento; doce na boca e icterícia na Umidade-Calor do Baço-Estômago.
+- **Fissura sozinha não fecha Yin vazio.** Para chamar de Yin vazio, precisa da língua vermelha com pouco revestimento (Auteroche) e de uma função que falha: sede, secura, calor nos cinco centros; no Estômago, fome sem vontade de comer. Fissura central sem isso é Estômago e hábito alimentar: pergunte primeiro pela comida.
+- **Bordas vermelhas dos dois lados** são Fígado e Vesícula: os dois autores concordam. **De um lado só**, pergunte antes por queixa daquele lado do corpo.
+- **Marcas de dente:** a leitura graduada da Kirschbaum, acima, inclui a do Auteroche (língua grossa com marcas no Yang do Rim que não segura a água).
 
 ## O que não se usa
 

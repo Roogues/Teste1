@@ -39,7 +39,7 @@
 
 **As equivalências de tradução, fixadas:** lento (Huan) = relaxado · mole (Ru) = macio ou úmido · tenso (Jin) = apertado ou duro · escorregadio (Hua) = deslizante.
 
-⚠ **A armadilha do "tenso" (acrescentado em 10/12/2026):** no **Auteroche**, "tenso" é o **Jin** (no Flaws, "apertado"; no Ross, "duro"). No **Ross**, a palavra "tenso" é o pulso **EM CORDA (Xian)** — é assim que este material sempre leu a Tabela 17.4 e a tendência do Fígado. A mesma palavra, dois pulsos. Ao citar o Ross, escrever "em corda" e anotar que no livro está "tenso". ⬜ Confirmar no original inglês (wiry × tight).
+⚠ **A armadilha do "tenso" (acrescentado em 10/12/2026):** no **Auteroche**, "tenso" é o **Jin** (no Flaws, "apertado"; no Ross, "duro"). No **Ross**, a palavra "tenso" é o pulso **EM CORDA (Xian)** — é assim que este material sempre leu a Tabela 17.4 e a tendência do Fígado. A mesma palavra, dois pulsos. Ao citar o Ross, escrever "em corda". ✅ Fechado em 12/12/2026 sem o original inglês (ver "Decidido em 12/12/2026", item 5).
 
 ## A divergência dos dois níveis, e como ela terminou
 
@@ -51,7 +51,7 @@ A tabela de correspondência em dois níveis (víscera no superficial, órgão n
 
 3. 🔴 **Triplo Aquecedor na posição 3 direita TEM fonte clássica.** O Mai Jing escreve "the infant door, which is also called the triple burner". **O que o clássico nunca põe nessa posição é o Mestre do Coração.**
 
-⬜ **Falta só ele dizer qual correspondência usa na clínica.**
+✅ **Decidido em 12/12/2026:** cada posição se lê na sua profundidade natural, e a tabela de dois níveis não nomeia Fu sozinha.
 
 ## As decisões de terminologia dele, de 06/12/2026
 
@@ -79,7 +79,7 @@ A tabela de correspondência em dois níveis (víscera no superficial, órgão n
 
 - 📌 **Sionneau, Kirschbaum e *Pi Wei Lun* entraram como mapa** (onde está cada coisa e para que serve), sem transcrição
 
-- ⬜ **Auteroche, o princípio de tratamento de duas síndromes do Baço e Estômago:** Umidade-Calor de Baço-Estômago (livro 309–317) e Insuficiência do Yin do Estômago (livro 318–321). A ficha original não o registrou, e as fichas `zangfu/baco-estomago/f-umidade-calor.md` e `j-yin-do-estomago-vazio.md` mandam conferir no livro
+- **Auteroche, o princípio de tratamento de duas síndromes do Baço e Estômago** (livro 309–317 e 318–321): a ficha original não o registrou. ✅ Em 12/12/2026 entrou uma síntese aprovada por ele; quando o Atlas abrir, confere-se.
 
 - **Fora do escopo desta skill:** seleção de pontos além do que a ficha ou o livro registra, e **dietoterapia chinesa**. São as próximas frentes do assistente
 
@@ -93,19 +93,25 @@ Ficam no computador do terapeuta, em `C:\Users\NoteBook\Documents\Medicina Chine
 
 ## O que espera a palavra dele
 
-1. **Qual correspondência de pulso ele usa na clínica**, agora que o Mai Jing falou.
-
-2. 🔴 **Confirmar que, na notação de pontos do Auteroche, AM = Vaso Concepção e DM = Vaso Governador. ⚠ É leitura minha, não está escrito no livro, e todos os pontos citados nestas fichas dependem disso.**
+1. 🔴 **Confirmar que, na notação de pontos do Auteroche, AM = Vaso Concepção e DM = Vaso Governador. ⚠ É leitura minha, não está escrito no livro, e todos os pontos citados nestas fichas dependem disso.**
 
    📌 *Conferência acrescentada em 10/12/2026, que reforça a leitura mas não substitui a confirmação:* todos os números citados com AM e DM caem em pontos coerentes com a indicação — 26 DM = VG-26 (Renzhong) para síncope · 20 DM = VG-20 (Baihui) · 14 DM = VG-14 (Dazhui) para Calor · 15 DM = VG-15 (Yamen) para abrir os orifícios · 4 AM + 8 AM = VC-4 (Guanyuan) + VC-8 (Shenque) para "fazer voltar o Yang", e o VC-8 é classicamente ponto só de moxa, o que bate com a indicação de moxa · 14 AM = VC-14 · 17 AM = VC-17. ⬜ **A confirmação definitiva é a legenda de notação do próprio livro**, que deve estar na introdução ou no capítulo de pontos.
 
-3. **"Tenso" no Ross = em corda (Xian)**, a confirmar no original inglês; e o "flutuante" do Ross no Sangue do Fígado vazio, provável erro de OCR (ZF 5, nota ²).
+2. **Vida sexual no questionário:** a leitura espera o Ross, *Zang Fu*, cap. 4 (PDF págs. 50 a 52), a ser transcrito numa sessão no computador dele, onde o PDF abre pela camada de texto (bloco 9.3, em `interrogatorio/01-dez-perguntas.md`).
 
-4. **Fogo Yin:** a formulação do *Pi Wei Lun* (calor do vazio do Baço) e a da transcrição do Flaws ("fogo do Fígado de Li Dong-yuan e Zhu Dan-xi") ainda não foram conferidas uma contra a outra (Pulso 4 ③).
+3. **Tabelas de pulso do Ross para Pulmão e Rim** (colunas com aviso nas ZF 3 e 4): o PDF só abre no computador dele. Falta ele escolher entre subir o PDF para o Drive ou pedir a transcrição à Janine.
 
-5. **Língua:** a skill usa a Kirschbaum para ler a língua como sinal e mantém a língua do Auteroche dentro das síndromes. O arranjo é da skill, e falta ele confirmar.
+4. **O "flutuante" do Ross no Sangue vazio:** conferir na imagem da cópia escaneada e no original inglês. Até lá vale fino.
 
-6. **Vida sexual no questionário:** a leitura espera o Ross, *Zang Fu*, cap. 4 (PDF págs. 50 a 52), a ser transcrito numa sessão no computador dele, onde o PDF abre pela camada de texto (bloco 9.3, em `interrogatorio/01-dez-perguntas.md`).
+## Decidido em 12/12/2026
+
+1. **Princípio de F e J** (Baço-Estômago): síntese a partir das frases do Auteroche nas síndromes vizinhas e do *Pi Wei Lun*. Está nas fichas `f-umidade-calor.md` e `j-yin-do-estomago-vazio.md`.
+2. **Língua:** revestimento gorduroso confirma mas não exclui; fissura sozinha não fecha Yin vazio; bordas dos dois lados = Fígado e Vesícula, de um lado só = lado do corpo; marcas de dente pela Kirschbaum (`fluxo/ler-a-lingua.md`).
+3. **Profundidade:** cada posição se lê na sua profundidade natural (Mai Jing, Livro 1, caps. 6 e 9; Ross). A tabela de dois níveis não nomeia Fu sozinha. Responde ao antigo item "qual correspondência de pulso ele usa".
+4. **Fígado, fino ou rápido:** três leituras, desempate pelo Mai Jing (`fluxo/ler-o-pulso.md`).
+5. **"Tenso" no Ross = em corda; "duro" no Ross = tenso.** Fechado sem o original inglês.
+6. **Fogo Yin:** a formulação do *Pi Wei Lun* e a do Flaws são o mesmo fogo. Em corda e rápido com vazio do Baço → pense em Fogo Yin; o princípio é fortificar o Baço e subir o claro.
+7. **"Vale o Auteroche quando o Flaws não tem entrada"** não foi decisão dele; é critério de montagem (ausência não é divergência), apoiado na correção de 10/12.
 
 ## Correções desta versão (10/12/2026)
 
@@ -203,3 +209,10 @@ Ficou uma linha de proteção onde o erro aconteceria:
 **O ganho medido:** a ficha inteira tinha 17.153 caracteres (cerca de 4.300 tokens). O índice tem 3.915. Com uma ficha de síndrome, a leitura cai para 32% da ficha inteira; com duas, 40%; com três, 50%.
 
 **Também mudaram:** o formato da resposta ("Alertas e divergências" virou "Alertas", e o pulso esperado é uma leitura só, com a fonte), `fluxo/ler-o-pulso.md` (como conferir o pulso esperado), `fluxo/ler-a-lingua.md` (num choque entre Auteroche e Kirschbaum, segue a Kirschbaum e anota a pendência) e `fluxo/exemplo-de-resposta.md`.
+
+## 12/12/2026: Coração e Intestino Delgado por síndrome
+
+O Coração seguiu o modelo do Baço-Estômago: `zangfu/coracao-intestino-delgado/` tem um índice e doze fichas (A a L), e a ficha original foi para `interno/zangfu-01-coracao-e-intestino-delgado.md`, com o registro do que a divisão fez. Era o único órgão sem divergência de pulso aberta.
+
+- ⬜ **Princípio de tratamento não registrado na ficha original:** Estase do Sangue do Coração (H) e Qi do Intestino Delgado doloroso (L). Espera a palavra dele ou a conferência no Auteroche, livro págs. 295–305.
+

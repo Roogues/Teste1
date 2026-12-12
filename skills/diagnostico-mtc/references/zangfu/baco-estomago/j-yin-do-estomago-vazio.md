@@ -15,4 +15,6 @@
 - ⚠ **A pressão inverte:** no Baço vazio a dor melhora com a pressão; aqui ela piora.
 - **Separa de H:** em H a pessoa come muito e emagrece, e a língua tem revestimento amarelo.
 
-**Princípio de tratamento:** ⬜ a ficha de origem não registrou o desta síndrome. Confira no Auteroche, livro págs. 318–321, antes de escrever.
+**Princípio de tratamento:** alimentar o Yin do Estômago e gerar os líquidos; se houver Calor, refrescar o Estômago. Evitar o que seca.
+- Síntese aprovada pelo terapeuta em 12/12/2026, com as frases do próprio Auteroche no Yin do Pulmão ("alimentar o Yin, umedecer o Pulmão") e do Rim ("alimentar o Yin e baixar o Fogo") e o *Pi Wei Lun*, pág. 66: o Estômago insuficiente só se nutre com o que umedece.
+- A ficha de origem não registrou o princípio. Quando o Atlas abrir, confere-se no Auteroche, livro págs. 318–321.

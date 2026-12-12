@@ -8,7 +8,7 @@ description: Diagnóstico em Medicina Chinesa pelo pulso, pela língua e pelas s
 Esta skill transforma achados clínicos em **hipóteses de padrão ranqueadas**, cada uma com a fonte. Os achados são pulso, língua, sintomas e contexto.
 
 A base:
-- **13 fichas:** 7 de pulso e 6 de Zang Fu, escritas a partir do acervo do terapeuta e conferidas autor contra autor. O Baço e o Estômago já estão divididos em um índice e uma ficha por síndrome;
+- **13 fichas:** 7 de pulso e 6 de Zang Fu, escritas a partir do acervo do terapeuta e conferidas autor contra autor. O Coração e o Intestino Delgado e o Baço e o Estômago já estão divididos em um índice e uma ficha por síndrome;
 - **5 notas de acervo;**
 - **o questionário de anamnese.**
 
@@ -92,7 +92,7 @@ O dado que falta vira a pergunta do bloco correspondente, com as palavras de lá
   | começou de repente ou devagar? | Superfície × Interior |
   | voz e respiração fracas, ou altas e pesadas? | Vazio × Plenitude |
 
-- **Ao chegar ao órgão:** se ele já tem pasta, leia o `00-indice.md` dela. Depois leia, de uma vez, só as fichas das 1 a 3 síndromes que sobrarem. Hoje só o Baço e o Estômago têm pasta (`zangfu/baco-estomago/`); os outros órgãos ainda estão em ficha inteira.
+- **Ao chegar ao órgão:** se ele já tem pasta, leia o `00-indice.md` dela. Depois leia, de uma vez, só as fichas das 1 a 3 síndromes que sobrarem. Hoje têm pasta o Coração e o Intestino Delgado (`zangfu/coracao-intestino-delgado/`) e o Baço e o Estômago (`zangfu/baco-estomago/`); os outros órgãos ainda estão em ficha inteira.
 - **Os aforismos e os sinais de segundo órgão** estão em `fluxo/montar-hipoteses.md`. Se fecharem duas síndromes, confira na ZF 6 se o par tem nome próprio.
 - **Ranqueie** pelo peso dos achados a favor e contra. **Um sinal-chave contra derruba a hipótese**, mesmo com muitos a favor.
 
@@ -190,11 +190,11 @@ Use esta estrutura. Encurte quando o caso for simples, mas mantenha a ordem. Um 
 Leia só o que o caso pede. Os caminhos são relativos a `references/`. Os arquivos de `fluxo/`, `pontos/` e `interrogatorio/` são indicados no passo em que entram; as fichas de pulso, em `fluxo/ler-o-pulso.md`.
 
 - **As fichas inteiras** (`pulso/`, `zangfu/01` e `03` a `06`) têm de 130 a 260 linhas cada. Cada uma começa pela fonte e termina num bloco "O que fica, na prática", o resumo para consulta rápida.
-- **As fichas por síndrome** (`zangfu/baco-estomago/`) têm de 20 a 30 linhas e terminam no princípio de tratamento. O índice da pasta tem cerca de 45.
+- **As fichas por síndrome** (`zangfu/coracao-intestino-delgado/`, `zangfu/baco-estomago/`) têm de 10 a 30 linhas e terminam no princípio de tratamento. Cada índice tem cerca de 45.
 
 | Arquivo | Leia quando |
 |---|---|
-| `zangfu/01-coracao-e-intestino-delgado.md` | palpitação, insônia com sonhos, amnésia, dor no peito, afta com ardor urinário, mucosidades no Coração, estase |
+| `zangfu/coracao-intestino-delgado/00-indice.md` (ZF 1) | palpitação, insônia com sonhos, amnésia, dor no peito, afta com ardor urinário, mucosidades no Coração, estase |
 | `zangfu/baco-estomago/00-indice.md` (ZF 2) | digestão, distensão, fezes, ptose e prolapso, sangramento por vazio, umidade, as quatro síndromes do Estômago. Primeiro o índice; depois só as fichas das síndromes finalistas |
 | `zangfu/03-pulmao-e-intestino-grosso.md` | tosse, escarro, resfriado frequente, transpiração, secura, obstipação, diarreia por umidade-calor |
 | `zangfu/04-rim-e-bexiga.md` | lombar, urina, edema, zumbido e surdez, impotência, ciclo por vazio, ossos e dentes |
