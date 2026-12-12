@@ -8,11 +8,11 @@ description: Diagnóstico em Medicina Chinesa pelo pulso, pela língua e pelas s
 Esta skill transforma achados clínicos em **hipóteses de padrão ranqueadas**, cada uma com a fonte. Os achados são pulso, língua, sintomas e contexto.
 
 A base:
-- **13 fichas:** 7 de pulso e 6 de Zang Fu, escritas a partir do acervo do terapeuta e conferidas autor contra autor;
+- **13 fichas:** 7 de pulso e 6 de Zang Fu, escritas a partir do acervo do terapeuta e conferidas autor contra autor. O Baço e o Estômago já estão divididos em um índice e uma ficha por síndrome;
 - **5 notas de acervo;**
 - **o questionário de anamnese.**
 
-Quem decide é sempre o terapeuta. A skill organiza o raciocínio, aponta o que falta perguntar e mostra onde os autores discordam.
+Quem decide é sempre o terapeuta. A skill organiza o raciocínio e aponta o que falta perguntar.
 
 Este arquivo traz as regras e o fluxo. **O detalhe de cada passo fica em `references/`**, e o passo diz qual arquivo ler quando o caso pede. Os caminhos citados abaixo são relativos a essa pasta.
 
@@ -25,7 +25,11 @@ Este arquivo traz as regras e o fluxo. **O detalhe de cada passo fica em `refere
 1. **Tudo com fonte.** Cada afirmação clínica leva a ficha, o autor e a página, ou a faixa de páginas que a ficha der. O terapeuta confere pelo livro, e afirmação sem página não tem como ser checada.
    - Se o caso sai do que as fichas cobrem, diga **"fora do acervo"**.
    - Conhecimento geral de MTC, se ajudar, vai separado e marcado como "sem fonte conferida".
-2. **Divergência se mostra, não se resolve.** Onde os autores dizem coisas diferentes, apresente cada versão com a fonte. As divergências conhecidas já estão marcadas nas fichas (⚠, 🔴, ⬜). Escolher é decisão clínica dele.
+2. **A resposta usa a leitura já sintetizada e não apresenta divergência entre autores.** As divergências foram analisadas e resolvidas nas fichas. Elas são material interno, para mudar a skill depois, e não entram no prontuário nem no receituário.
+   - Nas fichas por síndrome (hoje, Baço e Estômago), cada síndrome tem uma leitura só. Use essa.
+   - Nas fichas de órgão ainda inteiras, use a conclusão da conferência entre autores (✅, 👉).
+   - Onde a ficha ainda tem ⬜ aberto e isso muda o caso, diga numa linha em "Fora do acervo / pendências".
+   - A pasta `interno/` guarda as fichas originais e as conferências. Não se lê para responder caso.
 3. **Nenhum sinal fecha diagnóstico sozinho** (Pulso 5 ②e). O pulso confirma ou questiona o quadro, mas não o substitui. Uma hipótese precisa do conjunto: pulso, língua, sintomas e evolução.
 4. **A saída é técnica e única.** É escrita para o terapeuta, no vocabulário da MTC. Correspondência ocidental e prognóstico entram quando a ficha os dá.
 5. **Sinal de gravidade é informação, não motivo para recuar** (correção dele de 06/12/2026, ZF 6). Os quadros graves são justamente os que chegam ao consultório dele.
@@ -59,7 +63,7 @@ Liste o que veio e o que falta:
 
 Não trave por falta de dado: o que falta vira pergunta (passo 5).
 
-**Respostas do questionário de anamnese:** leia a parte do questionário que tem o bloco e cite autor e página. As divergências (sede, dor menstrual) já estão marcadas.
+**Respostas do questionário de anamnese:** leia a parte do questionário que tem o bloco e cite autor e página. Onde os autores leem diferente (sede, dor menstrual), o arquivo já dá a leitura combinada.
 
 | Bloco | Arquivo |
 |---|---|
@@ -88,12 +92,13 @@ O dado que falta vira a pergunta do bloco correspondente, com as palavras de lá
   | começou de repente ou devagar? | Superfície × Interior |
   | voz e respiração fracas, ou altas e pesadas? | Vazio × Plenitude |
 
+- **Ao chegar ao órgão:** se ele já tem pasta, leia o `00-indice.md` dela. Depois leia, de uma vez, só as fichas das 1 a 3 síndromes que sobrarem. Hoje só o Baço e o Estômago têm pasta (`zangfu/baco-estomago/`); os outros órgãos ainda estão em ficha inteira.
 - **Os aforismos e os sinais de segundo órgão** estão em `fluxo/montar-hipoteses.md`. Se fecharem duas síndromes, confira na ZF 6 se o par tem nome próprio.
 - **Ranqueie** pelo peso dos achados a favor e contra. **Um sinal-chave contra derruba a hipótese**, mesmo com muitos a favor.
 
 ### 4. Conferir pelo pulso esperado
 
-Para cada hipótese, diga que pulso cada autor espera e compare com o que foi sentido. Os autores são o Auteroche nas fichas Zang Fu, o Flaws na Tab. 7.5 e o Ross nas tabelas das fichas.
+Para cada hipótese, compare o pulso sentido com o pulso esperado da síndrome: o da ficha da síndrome ou, nas fichas de órgão ainda inteiras, a leitura que a conferência conclui. Cite a fonte.
 
 Se pulso e sintoma não batem:
 - 🔴 **No agudo, segue o sintoma; no crônico, o pulso.** Acima dos dois, **o vazio real manda sobre a plenitude aparente** (Pulso 3 ⑤).
@@ -163,19 +168,18 @@ Use esta estrutura. Encurte quando o caso for simples, mas mantenha a ordem. Um 
 ### 1. [Síndrome] — [mais provável / possível / menos provável]
 - **A favor:** …
 - **Contra / não explica:** …
-- **Pulso esperado:** Auteroche … · Flaws (Tab. 7.5) … · Ross … → [bate / não bate, e por quê]
+- **Pulso esperado:** … (fonte) → [bate / não bate, e por quê]
 - **Fonte:** [ficha, bloco] · [autor, pág.]
 ### 2. …
 
 ## Perguntas de desempate
 1. [pergunta de uma linha] → se sim, [hipótese X]; se não, [hipótese Y]
 
-## Alertas e divergências
+## Alertas
 - [sinal de gravidade ou armadilha ⚠, com fonte]
-- [onde os autores divergem neste caso, cada um com a fonte]
 
 ## Princípio de tratamento  ← só se pedido ou se a ficha dá
-- [como a ficha registra, com fonte]
+- [como a ficha registra, com fonte. Ex.: "aumentar o Qi, fortificar o Baço"]
 
 ## Fora do acervo / pendências
 - [o que o caso pediu e as fichas não cobrem; pendências do terapeuta que afetam este caso]
@@ -185,13 +189,13 @@ Use esta estrutura. Encurte quando o caso for simples, mas mantenha a ordem. Um 
 
 Leia só o que o caso pede. Os caminhos são relativos a `references/`. Os arquivos de `fluxo/`, `pontos/` e `interrogatorio/` são indicados no passo em que entram; as fichas de pulso, em `fluxo/ler-o-pulso.md`.
 
-- **As fichas** (`pulso/`, `zangfu/`) têm de 130 a 260 linhas cada.
-- Cada uma começa pela fonte e termina num bloco "O que fica, na prática", o resumo para consulta rápida.
+- **As fichas inteiras** (`pulso/`, `zangfu/01` e `03` a `06`) têm de 130 a 260 linhas cada. Cada uma começa pela fonte e termina num bloco "O que fica, na prática", o resumo para consulta rápida.
+- **As fichas por síndrome** (`zangfu/baco-estomago/`) têm de 20 a 30 linhas e terminam no princípio de tratamento. O índice da pasta tem cerca de 45.
 
 | Arquivo | Leia quando |
 |---|---|
 | `zangfu/01-coracao-e-intestino-delgado.md` | palpitação, insônia com sonhos, amnésia, dor no peito, afta com ardor urinário, mucosidades no Coração, estase |
-| `zangfu/02-baco-e-estomago.md` | digestão, distensão, fezes, ptose e prolapso, sangramento por vazio, umidade, as quatro síndromes do Estômago |
+| `zangfu/baco-estomago/00-indice.md` (ZF 2) | digestão, distensão, fezes, ptose e prolapso, sangramento por vazio, umidade, as quatro síndromes do Estômago. Primeiro o índice; depois só as fichas das síndromes finalistas |
 | `zangfu/03-pulmao-e-intestino-grosso.md` | tosse, escarro, resfriado frequente, transpiração, secura, obstipação, diarreia por umidade-calor |
 | `zangfu/04-rim-e-bexiga.md` | lombar, urina, edema, zumbido e surdez, impotência, ciclo por vazio, ossos e dentes |
 | `zangfu/05-figado-e-vesicula-biliar.md` | pulso em corda, cefaleia, vertigem, irritabilidade, flanco, olhos, tremor e Vento, corrimento, medo |
@@ -203,6 +207,7 @@ Leia só o que o caso pede. Os caminhos são relativos a `references/`. Os arqui
 | `acervo/tecnicas-do-tiago.md` | antes de sugerir pontos ou técnica |
 | `00-como-usar-e-chaves.md` | as 16 chaves do material, ou o significado das marcas 🔑 🔴 ⚠ ✅ ⬜ |
 | `apendice-fontes-e-pendencias.md` | estado de cada fonte, o que não foi fichado, os PDFs do acervo, as pendências do terapeuta, as correções de cada versão |
+| `interno/` | **não se lê para responder caso.** Fichas originais e conferências entre autores, para quem for mudar a skill |
 
 **Arquivos que não vieram nesta skill:**
 - As fichas citam `../inspecao/…`, `../lingua/…` e a "ficha do interrogatório".

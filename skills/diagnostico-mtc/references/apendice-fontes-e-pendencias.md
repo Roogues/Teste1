@@ -79,6 +79,8 @@ A tabela de correspondência em dois níveis (víscera no superficial, órgão n
 
 - 📌 **Sionneau, Kirschbaum e *Pi Wei Lun* entraram como mapa** (onde está cada coisa e para que serve), sem transcrição
 
+- ⬜ **Auteroche, o princípio de tratamento de duas síndromes do Baço e Estômago:** Umidade-Calor de Baço-Estômago (livro 309–317) e Insuficiência do Yin do Estômago (livro 318–321). A ficha original não o registrou, e as fichas `zangfu/baco-estomago/f-umidade-calor.md` e `j-yin-do-estomago-vazio.md` mandam conferir no livro
+
 - **Fora do escopo desta skill:** seleção de pontos além do que a ficha ou o livro registra, e **dietoterapia chinesa**. São as próximas frentes do assistente
 
 ## PDFs do acervo
@@ -187,3 +189,17 @@ O `SKILL.md` foi enxugado de 326 para 213 linhas. Ficaram nele só as regras que
 Ficou uma linha de proteção onde o erro aconteceria:
 - **Em `fluxo/ler-a-lingua.md`:** as três leituras de língua que caíram, sem o nome do autor. Elas aparecem fácil como "conhecimento geral".
 - **Em `pontos/como-entregar-pontos.md`:** a nota de que as fórmulas dos livros não entram na resposta, porque o Sionneau e o Ross as trazem junto dos padrões.
+
+## Piloto de 12/12/2026: Baço e Estômago por síndrome
+
+**A regra mudou:** a resposta usa a leitura já sintetizada e não apresenta divergência entre autores (SKILL.md, princípio 2). As divergências foram analisadas e resolvidas nas fichas e ficam como material interno. Não entram no prontuário nem no receituário.
+
+**A ficha `zangfu/02-baco-e-estomago.md` virou uma pasta, `zangfu/baco-estomago/`:**
+- `00-indice.md`: as dez síndromes numa tabela (chave, língua, pulso) e as perguntas que mais separam;
+- uma ficha por síndrome, de `a-qi-vazio.md` a `j-yin-do-estomago-vazio.md`. Cada uma traz sintomas, língua, pulso numa leitura só, causas, mecanismo, a chave, para onde caminha e o princípio de tratamento, que é a ponte para as futuras skills de pontos e de dietoterapia.
+
+**A ficha original foi para `interno/zangfu-02-baco-e-estomago.md`,** com a conferência entre autores e um registro do que a síntese fez. Os outros órgãos continuam em ficha inteira até serem divididos do mesmo jeito.
+
+**O ganho medido:** a ficha inteira tinha 17.153 caracteres (cerca de 4.300 tokens). O índice tem 3.915. Com uma ficha de síndrome, a leitura cai para 32% da ficha inteira; com duas, 40%; com três, 50%.
+
+**Também mudaram:** o formato da resposta ("Alertas e divergências" virou "Alertas", e o pulso esperado é uma leitura só, com a fonte), `fluxo/ler-o-pulso.md` (como conferir o pulso esperado), `fluxo/ler-a-lingua.md` (num choque entre Auteroche e Kirschbaum, segue a Kirschbaum e anota a pendência) e `fluxo/exemplo-de-resposta.md`.

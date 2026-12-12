@@ -47,10 +47,9 @@ Fontes: Pulso 1 ⑥ ⑦; Pulso 2 ⑧.
 
 ## Conferir pelo pulso esperado
 
-Para cada hipótese, diga **que pulso cada autor espera** e compare com o que foi sentido:
-- **Auteroche:** nas fichas Zang Fu.
-- **Flaws:** Tab. 7.5, em Pulso 4 ①.
-- **Ross:** nas tabelas de conferência das fichas Zang Fu. A Tab. 17.4, do Fígado, está em Pulso 5 e na ZF 5.
+Para cada hipótese, compare o pulso sentido com **o pulso esperado da síndrome**, uma leitura só (SKILL.md, princípio 2):
+- **Nas fichas por síndrome** (`../zangfu/baco-estomago/`), é a linha "Pulso" da ficha. Ela já junta o Auteroche e o Flaws (Tab. 7.5).
+- **Nas fichas de órgão ainda inteiras**, é a conclusão da tabela de conferência (Auteroche, Flaws Tab. 7.5, Ross). A Tab. 17.4 do Ross, do Fígado, está em Pulso 5 e na ZF 5.
 
 **Se pulso e sintoma não batem:**
 

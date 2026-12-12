@@ -146,7 +146,7 @@
 
 ### H — CALOR-UMIDADE NO FÍGADO E NA VESÍCULA BILIAR
 
-📌 **O livro é explícito:** "Essa síndrome reagrupa sintomas de 'Calor-Umidade fere o Baço' com sinais próprios aos meridianos do Fígado e da Vesícula Biliar." 🔗 **A metade de Baço está na ficha 02-baco-e-estomago.md, síndrome F.**
+📌 **O livro é explícito:** "Essa síndrome reagrupa sintomas de 'Calor-Umidade fere o Baço' com sinais próprios aos meridianos do Fígado e da Vesícula Biliar." 🔗 **A metade de Baço está na ficha baco-estomago/f-umidade-calor.md.**
 
 **FLANCOS E LADOS INCHADOS E DOLOROSOS · fadiga, abatimento · anorexia, náuseas, vômitos · BOCA AMARGA · dilatação abdominal · defecação irregular · oligúria escura. Às vezes: CORPO E OLHOS AMARELOS, febre e calafrios ALTERNADOS. No homem: testículos inchados, quentes, dolorosos; PRURIDO NO ESCROTO. Na mulher: LEUCORREIA AMARELA E MAL CHEIROSA, prurido genital externo. Revestimento lingual AMARELO E GORDUROSO. Pulso em corda (Xian), rápido (Shuo).**
 

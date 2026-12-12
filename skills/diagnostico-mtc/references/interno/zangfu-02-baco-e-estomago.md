@@ -1,4 +1,18 @@
-<!-- Zang Fu · FICHA 2 -->
+<!-- Zang Fu · FICHA 2 · ORIGINAL, MATERIAL INTERNO -->
+> ⛔ **Material interno de manutenção. Não se lê para responder caso.** A versão de consulta é a pasta `../zangfu/baco-estomago/`: um índice e uma ficha por síndrome. Esta ficha fica aqui com a conferência entre autores, para quem for mexer na skill.
+
+## Como esta ficha virou a pasta baco-estomago/ (12/12/2026)
+
+- **Cada síndrome (A a J) virou uma ficha** com sintomas, língua, pulso, causas, mecanismo, a chave, para onde caminha e o princípio de tratamento. O que só a Figura 32 dá foi para a ficha da síndrome correspondente (doce na boca em F, sem vontade de falar em C, nojo pelo alimento em F, a linha "para onde caminha").
+- **O pulso de cada ficha é uma leitura só**, tirada da conferência ⑤, que não tinha divergência. Os nomes já vêm na equivalência fixada (lento = relaxado = Huan; mole = macio = úmido = Ru).
+  - D recebeu o pulso em haste de cebolinha do Flaws, que o Auteroche não lista.
+  - F recebeu a entrada do Flaws "retenção de umidade-calor no Baço: macio, fino".
+  - A linha de pulso da Figura 32 (bloco ④) saiu embaralhada na transcrição e não foi usada. Valeu a coluna Auteroche da conferência ⑤.
+- **Ficou fora das fichas de consulta:** a tabela de conferência ⑤, a frase "o capítulo mais usado na clínica dele" e as observações escritas em primeira pessoa.
+- **Pendentes:** a ficha original não registra o princípio de tratamento de **F (Umidade-Calor)** nem de **J (Yin do Estômago)**. As duas fichas de consulta marcam ⬜ e mandam conferir no livro.
+
+---
+
 # Zang Fu 2 — Baço e Estômago
 
 **Fonte:** Auteroche, **livro págs. 309 a 317** (PDF 216 a 220), **com a Figura 32**. Lido por imagem em 06/12/2026. **Cruzado com:** Flaws, Tabela 7.5 · Ross, cap. 17.

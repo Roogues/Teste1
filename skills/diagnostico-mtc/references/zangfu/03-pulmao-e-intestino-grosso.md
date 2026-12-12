@@ -108,7 +108,7 @@
 
 > "A Umidade se acumula e se transforma em Mucosidades que sobem e embaraçam o Pulmão (daí o aforismo **'O Baço é a origem das mucosidades, o Pulmão é o vaso que as conserva'**)."
 
-👉 **Tosse com muito catarro branco não se trata só no Pulmão. A origem é o Baço. 🔗** Ficha 02-baco-e-estomago.md.
+👉 **Tosse com muito catarro branco não se trata só no Pulmão. A origem é o Baço. 🔗** Pasta baco-estomago/, índice 00-indice.md.
 
 **Princípio:** secar a Umidade, dissolver as Mucosidades, drenar o Pulmão.
 

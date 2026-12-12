@@ -123,8 +123,8 @@ Olhando as 24 condutas juntas, aparece um padrão único:
 |---|---|
 | afta na boca na posição 1 esq. profunda | Fogo do Coração descendo ao ID — ../zangfu/01-coracao-e-intestino-delgado.md |
 | calor nas palmas e nas solas | vazio de Yin, o Wu Xin Fan Re — mesma ficha |
-| peso no corpo, diarreia, sem vontade de mexer os membros | Qi do Baço vazio — ../zangfu/02-baco-e-estomago.md |
-| regurgitação ácida e frio no estômago | Frio no Estômago — mesma ficha |
+| peso no corpo, diarreia, sem vontade de mexer os membros | Qi do Baço vazio — ../zangfu/baco-estomago/a-qi-vazio.md |
+| regurgitação ácida e frio no estômago | Frio no Estômago — ../zangfu/baco-estomago/g-frio-no-estomago.md |
 | tosse do outono | Secura perversa fere o Pulmão — ../zangfu/03-pulmao-e-intestino-grosso.md |
 | zumbido, surdez, memória | Rim — ../inspecao/02-partes-do-corpo.md |
 | gosto amargo na boca | Vesícula Biliar — ficha do interrogatório |

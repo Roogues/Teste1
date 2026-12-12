@@ -9,7 +9,7 @@
 ### 1. Subida do Yang do Fígado — mais provável
 - **A favor:** em corda + fino + rápido; cefaleia momentânea; vertigem; lombos lassos; língua vermelha com pouco revestimento
 - **Contra / não explica:** —
-- **Pulso esperado:** Auteroche em corda, fino, rápido → bate. Flaws e Ross: sem entrada própria nas tabelas transcritas
+- **Pulso esperado:** em corda, fino, rápido (ZF 5, E) → bate
 - **Fonte:** Zang Fu 5, bloco E · Auteroche, livro págs. 343–359
 ### 2. Yin do Fígado e dos Rins vazio (síndrome complexa nº 5) — possível, pode ser a raiz da 1
 - **A favor:** calor nas mãos à noite (parte do calor nos cinco centros); zumbido; lombos lassos; pulso fino e rápido
@@ -23,7 +23,7 @@
 1. O zumbido é de cigarras ou de mar? → cigarras puxa para o vazio (2); mar, para o Fogo (3)
 2. Os flancos doem? → sim reforça a 2
 
-## Alertas e divergências
+## Alertas
 - ⚠ Na 1, "a aparência da doença está no excesso de Yang, porém a realidade está no Vazio de Yin": dispersar piora (ZF 5, E)
 ```
 

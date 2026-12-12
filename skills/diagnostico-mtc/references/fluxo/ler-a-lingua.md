@@ -12,7 +12,7 @@
 - **Fissura central:** é do Estômago e vem de **hábito alimentar**. Some quando o hábito muda.
 - **Marcas de dente:** quanto mais fundas e nítidas, mais sério o vazio do Qi de Estômago e Baço, **e do Yang de Baço e Rim**. Marcas desiguais, de um lado só, apontam o lado do corpo.
 - **A população muda o que se vê:** fora da China, fissura por vazio de Yin é comum, e revestimento grosso e gorduroso é menos comum que nos atlas chineses.
-- **A língua dentro de cada síndrome** das fichas Zang Fu é a descrição do Auteroche, e continua valendo como parte do quadro. ⬜ Se num caso uma leitura do Auteroche e uma da Kirschbaum se chocarem, mostre as duas (princípio 2).
+- **A língua dentro de cada síndrome** das fichas Zang Fu é a descrição do Auteroche, e continua valendo como parte do quadro. ⬜ Se num caso uma leitura do Auteroche e uma da Kirschbaum se chocarem, siga a Kirschbaum, que é a fonte de língua, e diga o choque numa linha em "Fora do acervo / pendências".
 
 ## O que não se usa
 
